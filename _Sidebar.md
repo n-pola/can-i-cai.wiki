@@ -1,7 +1,3 @@
-# Can I Cai? - Wiki
-
-***
-
 Dieses Wiki enthält Artefakte, [Decision Records](Decision-records) und Notizen die während der Ausarbeitung der Bachelorarbeit erstellt oder genutzt wurden.
 
 ## Vorbereitung
@@ -10,8 +6,9 @@ Dieses Wiki enthält Artefakte, [Decision Records](Decision-records) und Notizen
 * [Interview Notes und Ziele](Interview-Notes-und-Ziele)
 
 ## Kontextanalyse / Anforderungsanalyse
-* [Stakeholderanalyse / Anforderungen](Stakeholderanalyse)
 * [Experteninterviews Takeaways](Experteninterviews-Takeaways)
+* [Stakeholderanalyse / Anforderungen](Stakeholderanalyse)
+* [Userstories](Userstories)
 
 ## Gestaltung / Design
 
