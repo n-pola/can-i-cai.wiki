@@ -7,6 +7,7 @@ Dieses Wiki enthält Artefakte, [Decision Records](Decision-records) und Notizen
 
 # Kontextanalyse / Anforderungsanalyse
 * [Stakeholderanalyse / Anforderungen](Stakeholderanalyse)
+* [Experteninterviews Takeaways)(Experteninterviews-Takeaways)
 
 # Gestaltung / Design
 
