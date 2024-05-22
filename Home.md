@@ -1,18 +1,18 @@
 Dieses Wiki enthält Artefakte, [Decision Records](Decision-records) und Notizen die während der Ausarbeitung der Bachelorarbeit erstellt oder genutzt wurden.
 
-## Vorbereitung
+# Vorbereitung
 * Exposé
 * Einwilligungserklärung Interview
 * [Interview Notes und Ziele](Interview-Notes-und-Ziele)
 
-## Kontextanalyse / Anforderungsanalyse
+# Kontextanalyse / Anforderungsanalyse
 * [Experteninterviews Takeaways](Experteninterviews-Takeaways)
 * [Stakeholderanalyse / Anforderungen](Stakeholderanalyse)
 * [Userstories](Userstories)
 
-## Gestaltung / Design
+# Gestaltung / Design
 
-## Technologiewahl 
+# Technologiewahl 
 
-## Datenaggregation
+# Datenaggregation
 
