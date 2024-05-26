@@ -21,7 +21,7 @@ Eine Sammlung von Systemanforderungen, sortiert nach Meilensteinen und Prioritä
       <td>Bestandteil zu Prozess hinzufügen, Bestandteil in Daten erstellen</td>
       <td>
         Prozess speichern (lokal), Prozess teilen, Zusammenfassung der
-        Überprüfung
+        Überprüfung, Prozess Editor Fläche Zoomen, Prozess Editor Fläche Bewegen
       </td>
     </tr>
     <tr>
@@ -183,7 +183,9 @@ Eine Sammlung von Systemanforderungen, sortiert nach Meilensteinen und Prioritä
       <td>Frontend</td>
       <td>P3</td>
       <td></td>
-      <td>Prozess speichern (lokal)</td>
+      <td>
+        Prozess speichern (lokal), Name von lokal gespeichertem Prozess ändern
+      </td>
     </tr>
     <tr>
       <td>CIC-SR-30</td>
@@ -229,19 +231,52 @@ Eine Sammlung von Systemanforderungen, sortiert nach Meilensteinen und Prioritä
     </tr>
     <tr>
       <td>CIC-SR-36</td>
-      <td>Prozess Editor Fläche zoomen</td>
+      <td>Prozess Editor Fläche Zoomen</td>
       <td>Frontend</td>
       <td>P2</td>
-      <td>Prozess erstellen, Prozess Editor Fläche bewegen</td>
+      <td>Prozess erstellen</td>
       <td></td>
     </tr>
     <tr>
       <td>CIC-SR-37</td>
-      <td>Prozess Editor Fläche bewegen</td>
+      <td>Prozess Editor Fläche Bewegen</td>
       <td>Frontend</td>
       <td>P2</td>
       <td>Prozess erstellen</td>
-      <td>Prozess Editor Fläche zoomen</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>CIC-SR-40</td>
+      <td>Name von lokal gespeichertem Prozess ändern</td>
+      <td>Frontend</td>
+      <td>P3</td>
+      <td>Einem Prozess einen Name vergeben</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>CIC-SR-41</td>
+      <td>Impressum</td>
+      <td>Frontend</td>
+      <td>P3</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>CIC-SR-42</td>
+      <td>Datenschutzerklärung</td>
+      <td>Frontend</td>
+      <td>P3</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>CIC-SR-44</td>
+      <td>Toast messages zur Kommunikation mit dem/der Nutzer:in</td>
+      <td>Frontend</td>
+      <td>P2</td>
+      <td></td>
+      <td></td>
+    </tr>
   </tbody>
 </table>
 
@@ -311,6 +346,30 @@ Eine Sammlung von Systemanforderungen, sortiert nach Meilensteinen und Prioritä
       <td>CIC-SR-31</td>
       <td>Sammeln von fehlerhaften Suchen für Maintainer</td>
       <td>Backend, Frontend</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>CIC-SR-38</td>
+      <td>Paginierung der Ergebnisse bei Bestandteil suche</td>
+      <td>Frontend</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>CIC-SR-39</td>
+      <td>Bestandteil kopieren/duplizieren</td>
+      <td>Frontend</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>CIC-SR-45</td>
+      <td>Time to live für geteilte Prozesse in DB</td>
+      <td>Backend, Daten</td>
       <td></td>
       <td></td>
       <td></td>
