@@ -6,13 +6,13 @@
 * [Detailinformationen zu Bestandteil aufrufen](#detailinformationen-zu-bestandteil-aufrufen)
 * [Zusammenfassung der Überprüfung erhalten](#zusammenfassung-der-überprüfung-erhalten)
 * [Einem Prozess einen Namen geben](#einem-prozess-einen-namen-geben)
-* Prozess speichern (lokal)
-* Prozess teilen
-* Geteilten Prozess aufrufen
-* Lokal gespeicherten Prozess aufrufen
-* Lokal gespeicherte Prozesse anzeigen
-* Lokal gespeicherten Prozess löschen
-* Alle lokalen Prozesse löschen
+* [Prozess speichern (lokal)](#prozess-speichern)
+* [Prozess teilen](#prozess-teilen)
+* [Geteilten Prozess aufrufen](#geteilten-prozess-aufrufen)
+* [Lokal gespeicherten Prozess öffnen](#lokal-gespeicherten-prozess-öffnen)
+* [Lokal gespeicherte Prozesse anzeigen](#lokal-gespeicherte-prozesse-anzeigen)
+* [Lokal gespeicherten Prozess löschen](#lokal-gespeicherten-prozess-löschen)
+* [Alle lokalen Prozesse löschen](#alle-lokalen-prozesse-löschen)
 
 # Prozess erstellen
 
@@ -954,6 +954,830 @@
 <tr>
   <th valign="top" align="left">Subordinates</th>
   <td></td>
+</tr>
+</table>
+
+# Prozess speichern
+
+<table>
+<tr>
+  <th valign="top" align="left">Use Case</th>
+  <td>Prozess speichern</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Goal in Context</th>
+  <td>Einen erstellten Prozess lokal im local Storage speichern, um ihn später erneut aufrufen zu können</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Scope & Level</th>
+  <td>Primary task</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Preconditions</th>
+  <td>Es wurde ein valider Prozess erstellt und ein Name vergeben</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Success End Condition</th>
+  <td>Der Prozess wurde erfolgreich im localStorage des/der Nutzer:in gespeichert</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Failed End Condition</th>
+  <td>Der Prozess konnte nicht gespeichert werden und könnte verloren gehen.</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Primary, Secondary Actors</th>
+  <td>Nutzer:in, Can I CAI? - Webapp, Local storage des/der Nutzer:in</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Trigger</th>
+  <td>Click auf speichern Button</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Description</th>
+  <td>
+    <ol>
+      <li>Die Daten zum rekonstruieren eines Prozesses werden lokal gespeichert</li>
+      <li>Prozess selber wird als item gespeichert und mit Referenz zu diesem in einem Übersichtseintrag gespeichert</li> 
+      <li>Der/Die Nutzer:in enthält Information über den Ausgang des Prozesses</li>
+    </ol>
+  </td>
+</tr>
+<tr>
+  <th valign="top" align="left">Extensions</th>
+  <td>
+  </td>
+</tr>
+<tr>
+  <th valign="top" align="left">Subvariations</th>
+  <td>
+  </td>
+</tr>
+<tr>
+  <th colspan="2">Related Information</th>
+</tr>
+<tr>
+  <th valign="top" align="left">Priority</th>
+  <td>2</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Performance</th>
+  <td><1s</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Frequency</th>
+  <td>Gar nicht bis mehrere mal, je nach Nutzerverhalten</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Channels to actors</th>
+  <td>interactive, localStorage</td>
+</tr>
+<tr>
+  <th valign="top" align="left">OPEN ISSUES</th>
+  <td>
+    <ul>
+      <li>Dateistruktur gespeichert/geteilte Prozesse</li>
+    </ul>
+  </td>
+</tr>
+<tr>
+  <th valign="top" align="left">Due Date</th>
+  <td>Version 1.0</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Superordinates</th>
+  <td></td>
+</tr>
+<tr>
+  <th valign="top" align="left">Subordinates</th>
+  <td>Einem Prozess einen Namen geben</td>
+</tr>
+</table>
+
+# Prozess teilen
+
+<table>
+<tr>
+  <th valign="top" align="left">Use Case</th>
+  <td>Prozess teilen</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Goal in Context</th>
+  <td>Einen erstellten Prozess persistent in einer DB speichern, um diesen mit einen Link teilen zu können</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Scope & Level</th>
+  <td>Primary Task</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Preconditions</th>
+  <td>Es existiert ein korrekter Prozess, welcher einen Namen hat</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Success End Condition</th>
+  <td>Der Prozess wurde in der DB gespeichert und der User erhält einen Link um diesen zu teilen</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Failed End Condition</th>
+  <td>Der Prozess konnte nicht gespeichert werden und kann somit auch nicht geteilt werden.</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Primary, Secondary Actors</th>
+  <td>Nutzer:in, Can I CAI? - Webapp, Backend</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Trigger</th>
+  <td>"Teilen" Button/CTA</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Description</th>
+  <td>
+    <ol>
+      <li>Nutzer:in klickt auf Teilen button</li>
+      <li>Aktuelle Prozessdaten werden an das Backend gesendet</li>
+      <li>Backend speichert Prozess in DB</li>
+      <li>Backend sendet ID des Prozesses zurück</li>
+      <li>Modal mit Link zum geteilten Prozess wird angezeigt</li>
+      <li>Nutzer:in kann den Link direkt kopieren oder per Klick in die Zwischenablage speichern</li>
+      <li>Nutzer:in kann Modal schließen</li>
+      <li>Nutzer:in teilt Link</li>
+    </ol>
+  </td>
+</tr>
+<tr>
+  <th valign="top" align="left">Extensions</th>
+  <td>
+    <table>
+    </table>
+  </td>
+</tr>
+<tr>
+  <th valign="top" align="left">Subvariations</th>
+  <td>
+    <table>
+    </table>
+  </td>
+</tr>
+<tr>
+  <th colspan="2">Related Information</th>
+</tr>
+<tr>
+  <th valign="top" align="left">Priority</th>
+  <td>3</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Performance</th>
+  <td><1s</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Frequency</th>
+  <td>Am Ende der Prozesserstellung</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Channels to actors</th>
+  <td>interactive, backend</td>
+</tr>
+<tr>
+  <th valign="top" align="left">OPEN ISSUES</th>
+  <td>
+    <ul>
+      <li>Dateistruktur gespeichert/geteilte Prozesse</li>
+    </ul>
+  </td>
+</tr>
+<tr>
+  <th valign="top" align="left">Due Date</th>
+  <td>Version 1.0</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Superordinates</th>
+  <td></td>
+</tr>
+<tr>
+  <th valign="top" align="left">Subordinates</th>
+  <td>Geteilten Prozess aufrufen, Einem Prozess einen Namen geben</td>
+</tr>
+</table>
+
+# Geteilten Prozess aufrufen
+
+<table>
+<tr>
+  <th valign="top" align="left">Use Case</th>
+  <td>Geteilten Prozess aufrufen</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Goal in Context</th>
+  <td>Einen geteilten Prozess per Link aufrufen und in der Webapp angezeigt bekommen</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Scope & Level</th>
+  <td>Primary task</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Preconditions</th>
+  <td>Nutzer:in erhält einen validen Link mit einem geteilten Prozess</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Success End Condition</th>
+  <td>Der Prozess kann im Browser des Users rekonstruiert werden und wird angezeigt</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Failed End Condition</th>
+  <td>Der geteilte Prozess konnte nicht aufgerufen oder rekonstruiert werden.</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Primary, Secondary Actors</th>
+  <td>Nutzer:in, Can I CAI? - Webapp, Backend</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Trigger</th>
+  <td>Link mit geteiltem Prozess wird geöffnet</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Description</th>
+  <td>
+    <ol>
+      <li>User öffnet link mit geteiltem Prozess</li>
+      <li>Prozess wird geladen</li>
+      <li>Prozessdaten werden rekonstruiert</li>
+      <li>Prozess wird angezeigt</li>
+    </ol>
+  </td>
+</tr>
+<tr>
+  <th valign="top" align="left">Extensions</th>
+  <td>
+    <table>
+      <tr>
+        <th>Step</th>
+        <th>Branching Action</th>
+      </tr>
+      <tr>
+        <td>2a</td>
+        <td>Prozess kann nicht gefunden werden: <br> Fehlermeldung an User</td>
+      </tr>
+      <tr>
+        <td>3a</td>
+        <td>Prozess kann im Frontend nicht geparsed werden: <br>
+        Fehlermeldung an User</td>
+      </tr>
+    </table>
+  </td>
+</tr>
+<tr>
+  <th valign="top" align="left">Subvariations</th>
+  <td>
+    <table>
+    </table>
+  </td>
+</tr>
+<tr>
+  <th colspan="2">Related Information</th>
+</tr>
+<tr>
+  <th valign="top" align="left">Priority</th>
+  <td>3</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Performance</th>
+  <td><1s</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Frequency</th>
+  <td>Einmal wenn der Link aufgerufen wird, Link wir womöglich mehrmals aufgerufen</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Channels to actors</th>
+  <td>URL, interactive, backend</td>
+</tr>
+<tr>
+  <th valign="top" align="left">OPEN ISSUES</th>
+  <td>
+    <ul>
+      <li>Dateistruktur gespeichert/geteilte Prozesse</li>
+      <li>REST API Definition</li>
+    </ul>
+  </td>
+</tr>
+<tr>
+  <th valign="top" align="left">Due Date</th>
+  <td>Version 1.0</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Superordinates</th>
+  <td>Prozess teilen</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Subordinates</th>
+  <td>Einem Prozess einen Namen geben</td>
+</tr>
+</table>
+
+# Lokal gespeicherten Prozess öffnen
+
+<table>
+<tr>
+  <th valign="top" align="left">Use Case</th>
+  <td>Lokal gespeicherten Prozess öffnen</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Goal in Context</th>
+  <td>Einen lokal gespeicherten Prozess aus dem local storage laden und in der webapp anzeigen</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Scope & Level</th>
+  <td>Primary Task</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Preconditions</th>
+  <td>Es existiert mindestens ein gespeicherter Prozess im Localstorage</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Success End Condition</th>
+  <td>Der Prozess konnte erfolgreich geladen und dargestellt werden</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Failed End Condition</th>
+  <td>Der Prozess konnte nicht geladen oder dargestellt werden</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Primary, Secondary Actors</th>
+  <td>Nutzer:in, Can I CAI? - Webapp</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Trigger</th>
+  <td>Klick auf ein gespeicherten Prozess</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Description</th>
+  <td>
+    <ol>
+      <li>Prozess aus localstorage laden</li>
+      <li>...</li>
+    </ol>
+  </td>
+</tr>
+<tr>
+  <th valign="top" align="left">Extensions</th>
+  <td>
+    <table>
+      <tr>
+        <th>Step</th>
+        <th>Branching Action</th>
+      </tr>
+      <tr>
+        <td>1a</td>
+        <td>condition causing branching: <br> action or name of sub.use case</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>...</td>
+      </tr>
+    </table>
+  </td>
+</tr>
+<tr>
+  <th valign="top" align="left">Subvariations</th>
+  <td>
+    <table>
+      <tr>
+        <th>Step</th>
+        <th>Branching Action</th>
+      </tr>
+      <tr >
+        <td>1</td>
+        <td>list of variations</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>...</td>
+      </tr>
+    </table>
+  </td>
+</tr>
+<tr>
+  <th colspan="2">Related Information</th>
+</tr>
+<tr>
+  <th valign="top" align="left">Priority</th>
+  <td>how critical to your system / organization</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Performance</th>
+  <td>the amount of time this use case should take</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Frequency</th>
+  <td>how often it is expected to happen</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Channels to actors</th>
+  <td>e.g. interactive, static files, database, timeouts</td>
+</tr>
+<tr>
+  <th valign="top" align="left">OPEN ISSUES</th>
+  <td>
+    <ul>
+      <li>list of issues awaiting decision affecting this use case</li>
+    </ul>
+  </td>
+</tr>
+<tr>
+  <th valign="top" align="left">Due Date</th>
+  <td>date or release needed</td>
+</tr>
+<tr>
+  <th valign="top" align="left">...any other management information...</th>
+  <td>...as needed</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Superordinates</th>
+  <td>optional, name of use case(s) that includes this one</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Subordinates</th>
+  <td>optional, depending on tools, links to sub.use cases</td>
+</tr>
+</table>
+
+# Lokal gespeicherte Prozesse anzeigen
+
+<table>
+<tr>
+  <th valign="top" align="left">Use Case</th>
+  <td>the name is the goal as a short active verb phrase</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Goal in Context</th>
+  <td>a longer statement of the goal in context if needed</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Scope & Level</th>
+  <td>what system is being considered black box under design <br> one of : Summary, Primary Task, Subfunction</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Preconditions</th>
+  <td>what we expect is already the state of the world</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Success End Condition</th>
+  <td>the state of the world upon successful completion</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Failed End Condition</th>
+  <td>the state of the world if goal abandoned</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Primary, Secondary Actors</th>
+  <td>a role name or description for the primary actor <br> other systems relied upon to accomplish use case</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Trigger</th>
+  <td>the action upon the system that starts the use case</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Description</th>
+  <td>
+    <ol>
+      <li>step by step actions</li>
+      <li>...</li>
+    </ol>
+  </td>
+</tr>
+<tr>
+  <th valign="top" align="left">Extensions</th>
+  <td>
+    <table>
+      <tr>
+        <th>Step</th>
+        <th>Branching Action</th>
+      </tr>
+      <tr>
+        <td>1a</td>
+        <td>condition causing branching: <br> action or name of sub.use case</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>...</td>
+      </tr>
+    </table>
+  </td>
+</tr>
+<tr>
+  <th valign="top" align="left">Subvariations</th>
+  <td>
+    <table>
+      <tr>
+        <th>Step</th>
+        <th>Branching Action</th>
+      </tr>
+      <tr >
+        <td>1</td>
+        <td>list of variations</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>...</td>
+      </tr>
+    </table>
+  </td>
+</tr>
+<tr>
+  <th colspan="2">Related Information</th>
+</tr>
+<tr>
+  <th valign="top" align="left">Priority</th>
+  <td>how critical to your system / organization</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Performance</th>
+  <td>the amount of time this use case should take</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Frequency</th>
+  <td>how often it is expected to happen</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Channels to actors</th>
+  <td>e.g. interactive, static files, database, timeouts</td>
+</tr>
+<tr>
+  <th valign="top" align="left">OPEN ISSUES</th>
+  <td>
+    <ul>
+      <li>list of issues awaiting decision affecting this use case</li>
+    </ul>
+  </td>
+</tr>
+<tr>
+  <th valign="top" align="left">Due Date</th>
+  <td>date or release needed</td>
+</tr>
+<tr>
+  <th valign="top" align="left">...any other management information...</th>
+  <td>...as needed</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Superordinates</th>
+  <td>optional, name of use case(s) that includes this one</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Subordinates</th>
+  <td>optional, depending on tools, links to sub.use cases</td>
+</tr>
+</table>
+
+# Lokal gespeicherten Prozess löschen
+
+<table>
+<tr>
+  <th valign="top" align="left">Use Case</th>
+  <td>the name is the goal as a short active verb phrase</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Goal in Context</th>
+  <td>a longer statement of the goal in context if needed</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Scope & Level</th>
+  <td>what system is being considered black box under design <br> one of : Summary, Primary Task, Subfunction</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Preconditions</th>
+  <td>what we expect is already the state of the world</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Success End Condition</th>
+  <td>the state of the world upon successful completion</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Failed End Condition</th>
+  <td>the state of the world if goal abandoned</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Primary, Secondary Actors</th>
+  <td>a role name or description for the primary actor <br> other systems relied upon to accomplish use case</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Trigger</th>
+  <td>the action upon the system that starts the use case</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Description</th>
+  <td>
+    <ol>
+      <li>step by step actions</li>
+      <li>...</li>
+    </ol>
+  </td>
+</tr>
+<tr>
+  <th valign="top" align="left">Extensions</th>
+  <td>
+    <table>
+      <tr>
+        <th>Step</th>
+        <th>Branching Action</th>
+      </tr>
+      <tr>
+        <td>1a</td>
+        <td>condition causing branching: <br> action or name of sub.use case</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>...</td>
+      </tr>
+    </table>
+  </td>
+</tr>
+<tr>
+  <th valign="top" align="left">Subvariations</th>
+  <td>
+    <table>
+      <tr>
+        <th>Step</th>
+        <th>Branching Action</th>
+      </tr>
+      <tr >
+        <td>1</td>
+        <td>list of variations</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>...</td>
+      </tr>
+    </table>
+  </td>
+</tr>
+<tr>
+  <th colspan="2">Related Information</th>
+</tr>
+<tr>
+  <th valign="top" align="left">Priority</th>
+  <td>how critical to your system / organization</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Performance</th>
+  <td>the amount of time this use case should take</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Frequency</th>
+  <td>how often it is expected to happen</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Channels to actors</th>
+  <td>e.g. interactive, static files, database, timeouts</td>
+</tr>
+<tr>
+  <th valign="top" align="left">OPEN ISSUES</th>
+  <td>
+    <ul>
+      <li>list of issues awaiting decision affecting this use case</li>
+    </ul>
+  </td>
+</tr>
+<tr>
+  <th valign="top" align="left">Due Date</th>
+  <td>date or release needed</td>
+</tr>
+<tr>
+  <th valign="top" align="left">...any other management information...</th>
+  <td>...as needed</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Superordinates</th>
+  <td>optional, name of use case(s) that includes this one</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Subordinates</th>
+  <td>optional, depending on tools, links to sub.use cases</td>
+</tr>
+</table>
+
+# Alle lokalen Prozesse löschen
+
+<table>
+<tr>
+  <th valign="top" align="left">Use Case</th>
+  <td>the name is the goal as a short active verb phrase</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Goal in Context</th>
+  <td>a longer statement of the goal in context if needed</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Scope & Level</th>
+  <td>what system is being considered black box under design <br> one of : Summary, Primary Task, Subfunction</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Preconditions</th>
+  <td>what we expect is already the state of the world</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Success End Condition</th>
+  <td>the state of the world upon successful completion</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Failed End Condition</th>
+  <td>the state of the world if goal abandoned</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Primary, Secondary Actors</th>
+  <td>a role name or description for the primary actor <br> other systems relied upon to accomplish use case</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Trigger</th>
+  <td>the action upon the system that starts the use case</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Description</th>
+  <td>
+    <ol>
+      <li>step by step actions</li>
+      <li>...</li>
+    </ol>
+  </td>
+</tr>
+<tr>
+  <th valign="top" align="left">Extensions</th>
+  <td>
+    <table>
+      <tr>
+        <th>Step</th>
+        <th>Branching Action</th>
+      </tr>
+      <tr>
+        <td>1a</td>
+        <td>condition causing branching: <br> action or name of sub.use case</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>...</td>
+      </tr>
+    </table>
+  </td>
+</tr>
+<tr>
+  <th valign="top" align="left">Subvariations</th>
+  <td>
+    <table>
+      <tr>
+        <th>Step</th>
+        <th>Branching Action</th>
+      </tr>
+      <tr >
+        <td>1</td>
+        <td>list of variations</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>...</td>
+      </tr>
+    </table>
+  </td>
+</tr>
+<tr>
+  <th colspan="2">Related Information</th>
+</tr>
+<tr>
+  <th valign="top" align="left">Priority</th>
+  <td>how critical to your system / organization</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Performance</th>
+  <td>the amount of time this use case should take</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Frequency</th>
+  <td>how often it is expected to happen</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Channels to actors</th>
+  <td>e.g. interactive, static files, database, timeouts</td>
+</tr>
+<tr>
+  <th valign="top" align="left">OPEN ISSUES</th>
+  <td>
+    <ul>
+      <li>list of issues awaiting decision affecting this use case</li>
+    </ul>
+  </td>
+</tr>
+<tr>
+  <th valign="top" align="left">Due Date</th>
+  <td>date or release needed</td>
+</tr>
+<tr>
+  <th valign="top" align="left">...any other management information...</th>
+  <td>...as needed</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Superordinates</th>
+  <td>optional, name of use case(s) that includes this one</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Subordinates</th>
+  <td>optional, depending on tools, links to sub.use cases</td>
 </tr>
 </table>
 
