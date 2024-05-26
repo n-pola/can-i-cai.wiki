@@ -2,7 +2,6 @@ Dieses Wiki enthält Artefakte, [Decision Records](Decision-records) und Notizen
 
 # Vorbereitung
 * [Exposé](Exposé)
-* Einwilligungserklärung Interview
 * [Interview Notes und Ziele](Interview-Notes-und-Ziele)
 
 # Kontextanalyse / Anforderungsanalyse
