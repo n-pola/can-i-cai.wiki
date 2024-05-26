@@ -1313,7 +1313,9 @@
   <td>
     <ol>
       <li>Prozess aus localstorage laden</li>
-      <li>...</li>
+      <li>Prozessdaten rekonstruieren</li>
+      <li>Prozess anzeigen</li>
+      <li>User kann Prozess nutzen wie gewohnt</li>
     </ol>
   </td>
 </tr>
@@ -1327,11 +1329,7 @@
       </tr>
       <tr>
         <td>1a</td>
-        <td>condition causing branching: <br> action or name of sub.use case</td>
-      </tr>
-      <tr>
-        <td>2</td>
-        <td>...</td>
+        <td>Prozess kann nicht gefunden werden: <br> Fehlermeldung an User</td>
       </tr>
     </table>
   </td>
@@ -1339,20 +1337,6 @@
 <tr>
   <th valign="top" align="left">Subvariations</th>
   <td>
-    <table>
-      <tr>
-        <th>Step</th>
-        <th>Branching Action</th>
-      </tr>
-      <tr >
-        <td>1</td>
-        <td>list of variations</td>
-      </tr>
-      <tr>
-        <td>2</td>
-        <td>...</td>
-      </tr>
-    </table>
   </td>
 </tr>
 <tr>
@@ -1360,43 +1344,39 @@
 </tr>
 <tr>
   <th valign="top" align="left">Priority</th>
-  <td>how critical to your system / organization</td>
+  <td>2</td>
 </tr>
 <tr>
   <th valign="top" align="left">Performance</th>
-  <td>the amount of time this use case should take</td>
+  <td><1s</td>
 </tr>
 <tr>
   <th valign="top" align="left">Frequency</th>
-  <td>how often it is expected to happen</td>
+  <td>Bei Nutzern, welche die App öfter nutzen, nach dem ersten Visit jedes mal</td>
 </tr>
 <tr>
   <th valign="top" align="left">Channels to actors</th>
-  <td>e.g. interactive, static files, database, timeouts</td>
+  <td>interactive</td>
 </tr>
 <tr>
   <th valign="top" align="left">OPEN ISSUES</th>
   <td>
     <ul>
-      <li>list of issues awaiting decision affecting this use case</li>
+      <li>Dateistruktur gespeichert/geteilte Prozesse</li>
     </ul>
   </td>
 </tr>
 <tr>
   <th valign="top" align="left">Due Date</th>
-  <td>date or release needed</td>
-</tr>
-<tr>
-  <th valign="top" align="left">...any other management information...</th>
-  <td>...as needed</td>
+  <td>Version 1.0</td>
 </tr>
 <tr>
   <th valign="top" align="left">Superordinates</th>
-  <td>optional, name of use case(s) that includes this one</td>
+  <td>Prozess speichern, Lokal gespeicherte Prozesse anzeigen</td>
 </tr>
 <tr>
   <th valign="top" align="left">Subordinates</th>
-  <td>optional, depending on tools, links to sub.use cases</td>
+  <td></td>
 </tr>
 </table>
 
@@ -1405,42 +1385,43 @@
 <table>
 <tr>
   <th valign="top" align="left">Use Case</th>
-  <td>the name is the goal as a short active verb phrase</td>
+  <td>Lokal gespeicherte Prozesse anzeigen</td>
 </tr>
 <tr>
   <th valign="top" align="left">Goal in Context</th>
-  <td>a longer statement of the goal in context if needed</td>
+  <td>Um einen lokal gespeicherten Prozess öffnen zu können muss der User eine Übersicht seiner gespeicherten Prozesse erhalten können</td>
 </tr>
 <tr>
   <th valign="top" align="left">Scope & Level</th>
-  <td>what system is being considered black box under design <br> one of : Summary, Primary Task, Subfunction</td>
+  <td>Primary Task</td>
 </tr>
 <tr>
   <th valign="top" align="left">Preconditions</th>
-  <td>what we expect is already the state of the world</td>
+  <td>Es existieren gespeicherte Prozess im localstorage</td>
 </tr>
 <tr>
   <th valign="top" align="left">Success End Condition</th>
-  <td>the state of the world upon successful completion</td>
+  <td>Es kann eine Übersicht von gespeicherten Prozessen angezeigt werden</td>
 </tr>
 <tr>
   <th valign="top" align="left">Failed End Condition</th>
-  <td>the state of the world if goal abandoned</td>
+  <td>Es kann keine Übersicht erstellt werdne</td>
 </tr>
 <tr>
   <th valign="top" align="left">Primary, Secondary Actors</th>
-  <td>a role name or description for the primary actor <br> other systems relied upon to accomplish use case</td>
+  <td>Nutzer:in, Can I CAI? - Webapp</td>
 </tr>
 <tr>
   <th valign="top" align="left">Trigger</th>
-  <td>the action upon the system that starts the use case</td>
+  <td>Nutzer betritt die webapp und es befinden sich gespeicherte Prozesse im localstorage</td>
 </tr>
 <tr>
   <th valign="top" align="left">Description</th>
   <td>
     <ol>
-      <li>step by step actions</li>
-      <li>...</li>
+      <li>Informationen zu gespeicherten Prozessen werden aus local Storage geladen</li>
+      <li>Gespeicherte Prozess werden für User dargestellt</li>
+      <li>User interagiert mit gespeicherten Prozessen</li>
     </ol>
   </td>
 </tr>
@@ -1452,14 +1433,8 @@
         <th>Step</th>
         <th>Branching Action</th>
       </tr>
-      <tr>
         <td>1a</td>
-        <td>condition causing branching: <br> action or name of sub.use case</td>
-      </tr>
-      <tr>
-        <td>2</td>
-        <td>...</td>
-      </tr>
+        <td>Prozess kann nicht gefunden werden: <br> Fehlermeldung an User</td>
     </table>
   </td>
 </tr>
@@ -1472,12 +1447,8 @@
         <th>Branching Action</th>
       </tr>
       <tr >
-        <td>1</td>
-        <td>list of variations</td>
-      </tr>
-      <tr>
-        <td>2</td>
-        <td>...</td>
+        <td>3<td>
+        <td>Öffnen oder löschen</td>
       </tr>
     </table>
   </td>
@@ -1487,43 +1458,39 @@
 </tr>
 <tr>
   <th valign="top" align="left">Priority</th>
-  <td>how critical to your system / organization</td>
+  <td>2</td>
 </tr>
 <tr>
   <th valign="top" align="left">Performance</th>
-  <td>the amount of time this use case should take</td>
+  <td><1s</td>
 </tr>
 <tr>
   <th valign="top" align="left">Frequency</th>
-  <td>how often it is expected to happen</td>
+  <td>Bei jedem App Visit, wenn User Prozesse gespeichert hat</td>
 </tr>
 <tr>
   <th valign="top" align="left">Channels to actors</th>
-  <td>e.g. interactive, static files, database, timeouts</td>
+  <td>interactive frontend</td>
 </tr>
 <tr>
   <th valign="top" align="left">OPEN ISSUES</th>
   <td>
     <ul>
-      <li>list of issues awaiting decision affecting this use case</li>
+      <li>Dateistruktur gespeichert/geteilte Prozesse</li>
     </ul>
   </td>
 </tr>
 <tr>
   <th valign="top" align="left">Due Date</th>
-  <td>date or release needed</td>
-</tr>
-<tr>
-  <th valign="top" align="left">...any other management information...</th>
-  <td>...as needed</td>
+  <td>Version 1.0</td>
 </tr>
 <tr>
   <th valign="top" align="left">Superordinates</th>
-  <td>optional, name of use case(s) that includes this one</td>
+  <td></td>
 </tr>
 <tr>
   <th valign="top" align="left">Subordinates</th>
-  <td>optional, depending on tools, links to sub.use cases</td>
+  <td>Lokal gespeicherten Prozess öffnen, Lokal gespeicherten Prozess löschen, Alle lokalen Prozesse löschen</td>
 </tr>
 </table>
 
@@ -1532,42 +1499,45 @@
 <table>
 <tr>
   <th valign="top" align="left">Use Case</th>
-  <td>the name is the goal as a short active verb phrase</td>
+  <td>Lokal gespeicherten Prozess löschen</td>
 </tr>
 <tr>
   <th valign="top" align="left">Goal in Context</th>
-  <td>a longer statement of the goal in context if needed</td>
+  <td>Einen gespeicherten Prozess aus den lokalen Daten löschen</td>
 </tr>
 <tr>
   <th valign="top" align="left">Scope & Level</th>
-  <td>what system is being considered black box under design <br> one of : Summary, Primary Task, Subfunction</td>
+  <td>Primary task</td>
 </tr>
 <tr>
   <th valign="top" align="left">Preconditions</th>
-  <td>what we expect is already the state of the world</td>
+  <td>Es befinden sich gespeicherte Prozesse im localstorage</td>
 </tr>
 <tr>
   <th valign="top" align="left">Success End Condition</th>
-  <td>the state of the world upon successful completion</td>
+  <td>Der ausgewählte Prozess wurde aus dem localstorage gelöscht</td>
 </tr>
 <tr>
   <th valign="top" align="left">Failed End Condition</th>
-  <td>the state of the world if goal abandoned</td>
+  <td>Der gewünschte Prozess konnte nicht gelöscht werden</td>
 </tr>
 <tr>
   <th valign="top" align="left">Primary, Secondary Actors</th>
-  <td>a role name or description for the primary actor <br> other systems relied upon to accomplish use case</td>
+  <td>Nutzer:in, Can I CAI? - Webapp</td>
 </tr>
 <tr>
   <th valign="top" align="left">Trigger</th>
-  <td>the action upon the system that starts the use case</td>
+  <td>Interaktion mit "Löschen" Button/CTA</td>
 </tr>
 <tr>
   <th valign="top" align="left">Description</th>
   <td>
     <ol>
-      <li>step by step actions</li>
-      <li>...</li>
+      <li>User klick auf "Löschen" Button von einem Prozess in der Liste von Prozessen</li>
+      <li>Bestätigungsmodal erscheint</li>
+      <li>User bestätigt Löschung</li>
+      <li>Prozess wird aus localstorage gelöscht</li>
+      <li>Prozess wird nicht mehr in der Liste angezeigt</li>
     </ol>
   </td>
 </tr>
@@ -1580,12 +1550,8 @@
         <th>Branching Action</th>
       </tr>
       <tr>
-        <td>1a</td>
-        <td>condition causing branching: <br> action or name of sub.use case</td>
-      </tr>
-      <tr>
-        <td>2</td>
-        <td>...</td>
+        <td>3a</td>
+        <td>User bricht das Löschen ab: <br> Keine Änderung am localstorage</td>
       </tr>
     </table>
   </td>
@@ -1593,20 +1559,6 @@
 <tr>
   <th valign="top" align="left">Subvariations</th>
   <td>
-    <table>
-      <tr>
-        <th>Step</th>
-        <th>Branching Action</th>
-      </tr>
-      <tr >
-        <td>1</td>
-        <td>list of variations</td>
-      </tr>
-      <tr>
-        <td>2</td>
-        <td>...</td>
-      </tr>
-    </table>
   </td>
 </tr>
 <tr>
@@ -1614,43 +1566,39 @@
 </tr>
 <tr>
   <th valign="top" align="left">Priority</th>
-  <td>how critical to your system / organization</td>
+  <td>3</td>
 </tr>
 <tr>
   <th valign="top" align="left">Performance</th>
-  <td>the amount of time this use case should take</td>
+  <td><5s></td>
 </tr>
 <tr>
   <th valign="top" align="left">Frequency</th>
-  <td>how often it is expected to happen</td>
+  <td>Nicht sinnvoll schätzbar, hängt stark von Nutzerverhalten ab</td>
 </tr>
 <tr>
   <th valign="top" align="left">Channels to actors</th>
-  <td>e.g. interactive, static files, database, timeouts</td>
+  <td>interactive</td>
 </tr>
 <tr>
   <th valign="top" align="left">OPEN ISSUES</th>
   <td>
     <ul>
-      <li>list of issues awaiting decision affecting this use case</li>
+      <li>Dateistruktur gespeichert/geteilte Prozesse</li>
     </ul>
   </td>
 </tr>
 <tr>
   <th valign="top" align="left">Due Date</th>
-  <td>date or release needed</td>
-</tr>
-<tr>
-  <th valign="top" align="left">...any other management information...</th>
-  <td>...as needed</td>
+  <td>Version 1.0</td>
 </tr>
 <tr>
   <th valign="top" align="left">Superordinates</th>
-  <td>optional, name of use case(s) that includes this one</td>
+  <td>Lokal gespeicherte Prozesse anzeigen</td>
 </tr>
 <tr>
   <th valign="top" align="left">Subordinates</th>
-  <td>optional, depending on tools, links to sub.use cases</td>
+  <td>Alle lokalen Prozesse löschen</td>
 </tr>
 </table>
 
@@ -1659,42 +1607,44 @@
 <table>
 <tr>
   <th valign="top" align="left">Use Case</th>
-  <td>the name is the goal as a short active verb phrase</td>
+  <td>Alle lokalen Prozesse löschen</td>
 </tr>
 <tr>
   <th valign="top" align="left">Goal in Context</th>
-  <td>a longer statement of the goal in context if needed</td>
+  <td>Den localstorage clearen und alle lokal gespeicherten Prozesse löschen</td>
 </tr>
 <tr>
   <th valign="top" align="left">Scope & Level</th>
-  <td>what system is being considered black box under design <br> one of : Summary, Primary Task, Subfunction</td>
+  <td>Primary Task</td>
 </tr>
 <tr>
   <th valign="top" align="left">Preconditions</th>
-  <td>what we expect is already the state of the world</td>
+  <td>Es existieren Prozesse im localstorage</td>
 </tr>
 <tr>
   <th valign="top" align="left">Success End Condition</th>
-  <td>the state of the world upon successful completion</td>
+  <td>Alle Prozesse wurden aus dem localstorage gelöscht</td>
 </tr>
 <tr>
   <th valign="top" align="left">Failed End Condition</th>
-  <td>the state of the world if goal abandoned</td>
+  <td>Es konnten nicht alle Prozesse gelöscht werden</td>
 </tr>
 <tr>
   <th valign="top" align="left">Primary, Secondary Actors</th>
-  <td>a role name or description for the primary actor <br> other systems relied upon to accomplish use case</td>
+  <td>Nutzer:in, Can I CAI? - Webapp</td>
 </tr>
 <tr>
   <th valign="top" align="left">Trigger</th>
-  <td>the action upon the system that starts the use case</td>
+  <td>"Alles löschen" Button in Prozess übersicht</td>
 </tr>
 <tr>
   <th valign="top" align="left">Description</th>
   <td>
     <ol>
-      <li>step by step actions</li>
-      <li>...</li>
+      <li>User klickt Button, um alle Prozesse zu löschen</li>
+      <li>Bestätigungsmodal öffnet sich</li>
+      <li>User bestätigt Löschung</li>
+      <li>Alle Prozesse werden aus localstorage gelöscht</li>
     </ol>
   </td>
 </tr>
@@ -1707,12 +1657,8 @@
         <th>Branching Action</th>
       </tr>
       <tr>
-        <td>1a</td>
-        <td>condition causing branching: <br> action or name of sub.use case</td>
-      </tr>
-      <tr>
-        <td>2</td>
-        <td>...</td>
+        <td>3a</td>
+        <td>User bricht löschen ab: <br> Es wird keine Änderung am localstorage vorgenommen</td>
       </tr>
     </table>
   </td>
@@ -1721,18 +1667,6 @@
   <th valign="top" align="left">Subvariations</th>
   <td>
     <table>
-      <tr>
-        <th>Step</th>
-        <th>Branching Action</th>
-      </tr>
-      <tr >
-        <td>1</td>
-        <td>list of variations</td>
-      </tr>
-      <tr>
-        <td>2</td>
-        <td>...</td>
-      </tr>
     </table>
   </td>
 </tr>
@@ -1741,43 +1675,39 @@
 </tr>
 <tr>
   <th valign="top" align="left">Priority</th>
-  <td>how critical to your system / organization</td>
+  <td>3</td>
 </tr>
 <tr>
   <th valign="top" align="left">Performance</th>
-  <td>the amount of time this use case should take</td>
+  <td><5s</td>
 </tr>
 <tr>
   <th valign="top" align="left">Frequency</th>
-  <td>how often it is expected to happen</td>
+  <td>Nicht sinnvoll festlegbar</td>
 </tr>
 <tr>
   <th valign="top" align="left">Channels to actors</th>
-  <td>e.g. interactive, static files, database, timeouts</td>
+  <td>interaction</td>
 </tr>
 <tr>
   <th valign="top" align="left">OPEN ISSUES</th>
   <td>
     <ul>
-      <li>list of issues awaiting decision affecting this use case</li>
+      <li>Dateistruktur gespeichert/geteilte Prozesse</li>
     </ul>
   </td>
 </tr>
 <tr>
   <th valign="top" align="left">Due Date</th>
-  <td>date or release needed</td>
-</tr>
-<tr>
-  <th valign="top" align="left">...any other management information...</th>
-  <td>...as needed</td>
+  <td>Version 1.0, vielleicht 2.0</td>
 </tr>
 <tr>
   <th valign="top" align="left">Superordinates</th>
-  <td>optional, name of use case(s) that includes this one</td>
+  <td>Lokal gespeicherten Prozess löschen, Lokal gespeicherte Prozesse anzeigen</td>
 </tr>
 <tr>
   <th valign="top" align="left">Subordinates</th>
-  <td>optional, depending on tools, links to sub.use cases</td>
+  <td></td>
 </tr>
 </table>
 
