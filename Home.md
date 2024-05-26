@@ -9,6 +9,7 @@ Dieses Wiki enthält Artefakte, [Decision Records](Decision-records) und Notizen
 * [Stakeholderanalyse / Anforderungen](Stakeholderanalyse)
 * [Userstories](Userstories)
 * [System requirements](System-requirements)
+* [Usecases](Usecases)
 
 # Gestaltung / Design
 
