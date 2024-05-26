@@ -1,9 +1,23 @@
-- [Prozess erstellen](#prozess-erstellen)
-- [Bestandteil bearbeiten](#bestandteil-bearbeiten)
-- [Bestandteil entfernen](#bestandteil-entfernen)
-- [Bestandteil zwischen zwei bestehenden hinzufügen](#bestandteil-zwischen-zwei-bestehenden-hinzufügen)
-- [Eigenen Bestandteil hinzufügen](#eigenen-bestandteil-hinzufügen)
-- [Template](#template)
+* [Prozesscheck / Workflow erstellen](#prozess-erstellen)
+  * [Bestandteil bearbeiten](#bestandteil-bearbeiten)
+  * [Bestandteil aus Prozess entfernen](#bestandteil-entfernen)
+  * [Bestandteil zwischen zwei bestehenden hinzufügen](bestandteil-zwischen-zwei-bestehenden-hinzufügen)
+  * [Eigenen Bestandteil hinzufügen](#eigenen-bestandteil-hinzufügen)
+* Detailinformationen zu Bestandteil aufrufen
+  * Vorschläge für alternative Geräte/Software erhalten
+  * Hersteller kontaktieren
+  * Maintainer über Fehlinformationen informieren
+* Zusammenfassung der Überprüfung erhalten
+  * Vorschläge für alternative Geräte/Software erhalten
+* Prozess speichern (lokal)
+  * Einem Prozess einen Namen geben
+* Prozess teilen
+  * Einem Prozess einen Namen geben
+* Geteilten Prozess aufrufen
+* Lokal gespeicherten Prozess aufrufen
+* Lokal gespeicherte Prozesse anzeigen
+* Lokal gespeicherten Prozess löschen
+* Alle lokalen Prozesse löschen
 
 # Prozess erstellen
 
