@@ -227,6 +227,21 @@ Eine Sammlung von Systemanforderungen, sortiert nach Meilensteinen und Prioritä
       <td>Lokal gespeicherten Prozess löschen</td>
       <td></td>
     </tr>
+    <tr>
+      <td>CIC-SR-36</td>
+      <td>Prozess Editor Fläche zoomen</td>
+      <td>Frontend</td>
+      <td>P2</td>
+      <td>Prozess erstellen, Prozess Editor Fläche bewegen</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>CIC-SR-37</td>
+      <td>Prozess Editor Fläche bewegen</td>
+      <td>Frontend</td>
+      <td>P2</td>
+      <td>Prozess erstellen</td>
+      <td>Prozess Editor Fläche zoomen</td>
   </tbody>
 </table>
 

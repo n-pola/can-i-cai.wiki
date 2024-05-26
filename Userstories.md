@@ -140,6 +140,11 @@
     <td></td>
   </tr>
   <tr>
+    <td>CIC-US-28</td>
+    <td>Als Nutzer mit einem großen Prozess möchte ich in der Lage sein, an dessen Representation heran oder heraus zu zoom um Details oder den gesamten Prozess einsehen zu können.</td>
+    <td></td>
+  </tr>
+  <tr>
     <td>CIC-US-000</td>
     <td></td>
     <td></td>
