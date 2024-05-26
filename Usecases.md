@@ -3,10 +3,7 @@
   * [Bestandteil aus Prozess entfernen](#bestandteil-entfernen)
   * [Bestandteil zwischen zwei bestehenden hinzufügen](bestandteil-zwischen-zwei-bestehenden-hinzufügen)
   * [Eigenen Bestandteil hinzufügen](#eigenen-bestandteil-hinzufügen)
-* Detailinformationen zu Bestandteil aufrufen
-  * Vorschläge für alternative Geräte/Software erhalten
-  * Hersteller kontaktieren
-  * Maintainer über Fehlinformationen informieren
+* [Detailinformationen zu Bestandteil aufrufen](#detailinformationen-zu-bestandteil-aufrufen)
 * Zusammenfassung der Überprüfung erhalten
   * Vorschläge für alternative Geräte/Software erhalten
 * Prozess speichern (lokal)
@@ -628,6 +625,116 @@
   <td></td>
 </tr>
 </table>
+
+# Detailinformationen zu Bestandteil aufrufen
+
+<table>
+<tr>
+  <th valign="top" align="left">Use Case</th>
+  <td>Detailinformationen zu Bestandteil aufrufen</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Goal in Context</th>
+  <td>Weitere Informationen zu einem hinzugefügten Bestandteil aufrufen</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Scope & Level</th>
+  <td>Primary task</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Preconditions</th>
+  <td>Es wurde mindestens ein Bestandteil aus vorhandenen Daten zum Prozess hinzugefügt</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Success End Condition</th>
+  <td>Nutzer:in konnte weitere Informationen einsehen</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Failed End Condition</th>
+  <td>Es konnten keine Detailinformationen eingesehen werden</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Primary, Secondary Actors</th>
+  <td>Nutzer:in, Can I CAI? - Webapp</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Trigger</th>
+  <td>Klick auf Bestandteil/Information Button/CTA/Icon</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Description</th>
+  <td>
+    <ol>
+      <li>Detailinformationen öffnen wird ausgewählt</li>
+      <li>Modal zu Bestandteil öffnet sich</li>
+      <li>Informationen zu Hersteller, Komptaibilität, Software/Hardwareversionen, Alternativen werden angezeigt</li>
+      <li>Optionen zum melden von Fehlinformationen oder Kontakt zum Hersteller werden angezeigt</li>
+      <li>Modal schließen</li>
+    </ol>
+  </td>
+</tr>
+<tr>
+  <th valign="top" align="left">Extensions</th>
+  <td>
+    <table>
+      <tr>
+        <th>Step</th>
+        <th>Branching Action</th>
+      </tr>
+      <tr>
+        <td>2a</td>
+        <td>Es handelt sich um einen eigenen Bestandteil: <br> Eigener Bestandteil Editor wird geöffnet? Selbe wie Detailmodal nur mit veränderbaren Inputs?</td>
+      </tr>
+    </table>
+  </td>
+</tr>
+<tr>
+  <th valign="top" align="left">Subvariations</th>
+  <td>
+  </td>
+</tr>
+<tr>
+  <th colspan="2">Related Information</th>
+</tr>
+<tr>
+  <th valign="top" align="left">Priority</th>
+  <td>2</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Performance</th>
+  <td>öffnen instant, interaktion je nachdem wie langer der User braucht </td>
+</tr>
+<tr>
+  <th valign="top" align="left">Frequency</th>
+  <td>Wahrscheinlich für jeden Bestandteil</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Channels to actors</th>
+  <td>interactive, database/backend/data</td>
+</tr>
+<tr>
+  <th valign="top" align="left">OPEN ISSUES</th>
+  <td>
+    <ul>
+      <li>Datenstruktur</li>
+      <li>Datenaggregation</li>
+    </ul>
+  </td>
+</tr>
+<tr>
+  <th valign="top" align="left">Due Date</th>
+  <td>Version 1.0</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Superordinates</th>
+  <td></td>
+</tr>
+<tr>
+  <th valign="top" align="left">Subordinates</th>
+  <td></td>
+</tr>
+</table>
+
 
 # Template
 
