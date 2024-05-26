@@ -1,8 +1,7 @@
 # Can I Cai? - Wiki
 
 ## Vorbereitung
-* Exposé
-* Einwilligungserklärung Interview
+* [Exposé](Exposé)
 * [Interview Notes und Ziele](Interview-Notes-und-Ziele)
 
 ## Kontextanalyse / Anforderungsanalyse
