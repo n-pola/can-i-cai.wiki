@@ -4,12 +4,10 @@
   * [Bestandteil zwischen zwei bestehenden hinzufügen](bestandteil-zwischen-zwei-bestehenden-hinzufügen)
   * [Eigenen Bestandteil hinzufügen](#eigenen-bestandteil-hinzufügen)
 * [Detailinformationen zu Bestandteil aufrufen](#detailinformationen-zu-bestandteil-aufrufen)
-* Zusammenfassung der Überprüfung erhalten
-  * Vorschläge für alternative Geräte/Software erhalten
+* [Zusammenfassung der Überprüfung erhalten](#zusammenfassung-der-überprüfung-erhalten)
+* [Einem Prozess einen Namen geben](#einem-prozess-einen-namen-geben)
 * Prozess speichern (lokal)
-  * Einem Prozess einen Namen geben
 * Prozess teilen
-  * Einem Prozess einen Namen geben
 * Geteilten Prozess aufrufen
 * Lokal gespeicherten Prozess aufrufen
 * Lokal gespeicherte Prozesse anzeigen
@@ -667,7 +665,7 @@
     <ol>
       <li>Detailinformationen öffnen wird ausgewählt</li>
       <li>Modal zu Bestandteil öffnet sich</li>
-      <li>Informationen zu Hersteller, Komptaibilität, Software/Hardwareversionen, Alternativen werden angezeigt</li>
+      <li>Informationen zu Hersteller, Kompatibilität, Software/Hardwareversionen, Alternativen werden angezeigt</li>
       <li>Optionen zum melden von Fehlinformationen oder Kontakt zum Hersteller werden angezeigt</li>
       <li>Modal schließen</li>
     </ol>
@@ -702,7 +700,7 @@
 </tr>
 <tr>
   <th valign="top" align="left">Performance</th>
-  <td>öffnen instant, interaktion je nachdem wie langer der User braucht </td>
+  <td>öffnen instant, Interaktion je nachdem wie langer der User braucht </td>
 </tr>
 <tr>
   <th valign="top" align="left">Frequency</th>
@@ -735,6 +733,229 @@
 </tr>
 </table>
 
+# Zusammenfassung der Überprüfung erhalten
+<table>
+<tr>
+  <th valign="top" align="left">Use Case</th>
+  <td>Zusammenfassung der Überprüfung erhalten</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Goal in Context</th>
+  <td>Bei der Erstellung eines Prozesse eine Zusammenfassung des aktuellen Stands der Kompatibilität anzeigen </td>
+</tr>
+<tr>
+  <th valign="top" align="left">Scope & Level</th>
+  <td>Summary/Primary Task</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Preconditions</th>
+  <td>Es wurde ein Prozess mit einem Startelement und einem Veröffentlichungselement und beliebig vielen Bestandteilen dazwischen erstellt.</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Success End Condition</th>
+  <td>Der Nutzer hat eine sinnvolle Zusammenfassung erhalten</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Failed End Condition</th>
+  <td>Es konnte keine Aussagekräftige Zusammenfassung gebildet werden</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Primary, Secondary Actors</th>
+  <td>Nutzer:in, Can I CAI? - Webapp</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Trigger</th>
+  <td>Automatisch während Nutzer:in seinen Prozess erstellt</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Description</th>
+  <td>
+    <ol>
+      <li>Nutzer erstellt/verändert Prozess</li>
+      <li>Zusammenfassung wird permanent angezeigt</li>
+      <li>Bei Änderungen wird Zusammenfassung aktualisiert</li>
+      <li>Zusammenfassung zeigt Kompatibilität des Prozesses an</li>
+      <li>Nutzer:in kann von Zusammenfassungselement aus Prozess teilen</li>
+    </ol>
+  </td>
+</tr>
+<tr>
+  <th valign="top" align="left">Extensions</th>
+  <td>
+    <table>
+      <tr>
+        <th>Step</th>
+        <th>Branching Action</th>
+      </tr>
+      <tr>
+        <td>1a</td>
+        <td>Prozess erfüllt nicht die erforderlichen Bedingungen für eine Zusammenfassung: <br> Es wird ein Hinweis angezeigt, dass entsprechende Bestandteile hinzugefügt werden müssen</td>
+      </tr>
+    </table>
+  </td>
+</tr>
+<tr>
+  <th valign="top" align="left">Subvariations</th>
+  <td>
+    <table>
+    </table>
+  </td>
+</tr>
+<tr>
+  <th colspan="2">Related Information</th>
+</tr>
+<tr>
+  <th valign="top" align="left">Priority</th>
+  <td>2</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Performance</th>
+  <td>0s</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Frequency</th>
+  <td>Bei jeder Änderung des Prozesses, bei jeder Session, permanent sichtbar</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Channels to actors</th>
+  <td>automatic element, based on interactions in other parts</td>
+</tr>
+<tr>
+  <th valign="top" align="left">OPEN ISSUES</th>
+  <td>
+    <ul>
+      <li>Datenstruktur</li>
+      <li>Bestimmung gesamter Kompatibilität</li>
+    </ul>
+  </td>
+</tr>
+<tr>
+  <th valign="top" align="left">Due Date</th>
+  <td>Version 1.0</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Superordinates</th>
+  <td>Prozess erstellen</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Subordinates</th>
+  <td></td>
+</tr>
+</table>
+
+# Einem Prozess einen Namen geben
+
+<table>
+<tr>
+  <th valign="top" align="left">Use Case</th>
+  <td>Einem Prozess einen Name geben</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Goal in Context</th>
+  <td>Nutzer:innen müssen einen Prozess einen Namen geben können, um diese sinnvoll speichern und teilen zu können.</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Scope & Level</th>
+  <td>Subfunction</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Preconditions</th>
+  <td>Der Nutzer ist im Prozess Editor/Checker der webapp</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Success End Condition</th>
+  <td>Dem Prozess konnte ein Name zugeordnet werden</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Failed End Condition</th>
+  <td>Dem Prozess konnte kein Name zugeordnet werden</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Primary, Secondary Actors</th>
+  <td>Nutzer:in, Can I CAI? - Webapp</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Trigger</th>
+  <td>Nutzer interagiert mit Bereich zum Namen ändern, Nutzer möchte Prozess ohne Namen speichern</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Description</th>
+  <td>
+    <ol>
+      <li>Input für Namen wird fokussiert und highlighted</li>
+      <li>Nutzer:in gibt Namen für Prozess ein</li>
+      <li>Nutzer:in bestätigt Eingabe</li>
+      <li>Prozessname wird flüchtig in der Datenhaltung der Webapp gespeichert</li>
+    </ol>
+  </td>
+</tr>
+<tr>
+  <th valign="top" align="left">Extensions</th>
+  <td>
+    <table>
+      <tr>
+        <th>Step</th>
+        <th>Branching Action</th>
+      </tr>
+      <tr>
+        <td>4a</td>
+        <td>Eingabe des Names wurde durch speicher Intention getriggert: <br> Prozess wird mit neuem Name gespeichert</td>
+      </tr>
+    </table>
+  </td>
+</tr>
+<tr>
+  <th valign="top" align="left">Subvariations</th>
+  <td>
+    <table>
+      <tr>
+        <th>Step</th>
+        <th>Branching Action</th>
+      </tr>
+      <tr >
+        <td>3</td>
+        <td>Eingabe wird abgebrochen, Name verworfen</td>
+      </tr>
+    </table>
+  </td>
+</tr>
+<tr>
+  <th colspan="2">Related Information</th>
+</tr>
+<tr>
+  <th valign="top" align="left">Priority</th>
+  <td>3</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Performance</th>
+  <td>10s</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Frequency</th>
+  <td>Einmal pro Prozess, ggf. mit Änderung des Namens mehrmals</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Channels to actors</th>
+  <td>interactive frontend</td>
+</tr>
+<tr>
+  <th valign="top" align="left">OPEN ISSUES</th>
+  <td>
+  </td>
+</tr>
+<tr>
+  <th valign="top" align="left">Due Date</th>
+  <td>Version 1.0</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Superordinates</th>
+  <td>Prozess speichern (lokal), Prozess teilen</td>
+</tr>
+<tr>
+  <th valign="top" align="left">Subordinates</th>
+  <td></td>
+</tr>
+</table>
 
 # Template
 
