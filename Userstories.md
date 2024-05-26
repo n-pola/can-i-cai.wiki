@@ -16,7 +16,7 @@
   </tr>
   <tr>
     <td>CIC-US-03</td>
-    <td>Als Nutzer möchte ich die Möglichkeit haben, Bestandteile des erstellen Prozesses zu entfernen und zu bearbeiten, um Fehler korrigieren zu können.</td>
+    <td>Als Nutzer:in möchte ich die Möglichkeit haben, Bestandteile des erstellen Prozesses zu entfernen und zu bearbeiten, um Fehler korrigieren zu können.</td>
     <td></td>
   </tr>
   <tr>
@@ -26,7 +26,7 @@
   </tr>
   <tr>
     <td>CIC-US-05</td>
-    <td>Als Nutzer möchte ich die Möglichkeit haben, mehrere Objekte auswählen/markieren zu können, um diese zusammen zu löschen.</td>
+    <td>Als Nutzer:in möchte ich die Möglichkeit haben, mehrere Objekte auswählen/markieren zu können, um diese zusammen zu löschen.</td>
     <td></td>
   </tr>
   <tr>
@@ -41,7 +41,7 @@
   </tr>
   <tr>
     <td>CIC-US-08</td>
-    <td>Als Nutzer möchte ich die Möglichkeit haben, meinen Workflow auch dann erstellen zu können, wenn Teile davon nicht in den vorhandenen Daten auffindbar sind, um den Rest meines Prozesses trotzdem überprüfen zu können.</td>
+    <td>Als Nutzer:in möchte ich die Möglichkeit haben, meinen Workflow auch dann erstellen zu können, wenn Teile davon nicht in den vorhandenen Daten auffindbar sind, um den Rest meines Prozesses trotzdem überprüfen zu können.</td>
     <td></td>
   </tr>
   <tr>
@@ -51,7 +51,7 @@
   </tr>
   <tr>
     <td>CIC-US-10</td>
-    <td>Als Nutzer möchte ich am Ende der Nutzung des Tools eine Zusammenfassung der Ergebnisse erhalten, um kompakt zu sehen ob mein Prozess kompatibel ist oder nicht.</td>
+    <td>Als Nutzer:in möchte ich am Ende der Nutzung des Tools eine Zusammenfassung der Ergebnisse erhalten, um kompakt zu sehen ob mein Prozess kompatibel ist oder nicht.</td>
     <td></td>
   </tr>
   <tr>
@@ -61,12 +61,12 @@
   </tr>
   <tr>
     <td>CIC-US-12</td>
-    <td>Als Nutzer möchte ich die Möglichkeit haben, Detailinformationen zu einem Bestandteil zu erhalten, um dessen Kompatibilität und Stand besser einschätzen zu können.</td>
+    <td>Als Nutzer:in möchte ich die Möglichkeit haben, Detailinformationen zu einem Bestandteil zu erhalten, um dessen Kompatibilität und Stand besser einschätzen zu können.</td>
     <td></td>
   </tr>
   <tr>
     <td>CIC-US-13</td>
-    <td>Als Nutzer möchte ich die Möglichkeit haben, meinen Prozess zu speichern, um diesen später wieder aufrufen zu können.</td>
+    <td>Als Nutzer:in möchte ich die Möglichkeit haben, meinen Prozess zu speichern, um diesen später wieder aufrufen zu können.</td>
     <td></td>
   </tr>
   <tr>
@@ -76,7 +76,7 @@
   </tr>
   <tr>
     <td>CIC-US-15</td>
-    <td>Als Nutzer mit Rechercheauftrag möchte ich die Möglichkeit haben, den erstellten Workflow und das Ergebnis teilen zu können, um es an meinen Vorgesetzten weiterleiten zu können.</td>
+    <td>Als Nutzer:in mit Rechercheauftrag möchte ich die Möglichkeit haben, den erstellten Workflow und das Ergebnis teilen zu können, um es an meinen Vorgesetzten weiterleiten zu können.</td>
     <td></td>
   </tr>
   <tr>
@@ -86,27 +86,27 @@
   </tr>
   <tr>
     <td>CIC-US-17</td>
-    <td>Als Nutzer, welcher nicht mit CAI vertraut ist, möchte ich ich die Möglichkeit haben, Informationen darüber zu erhalten, um verstehen zu können, worum es geht.</td>
+    <td>Als Nutzer:in, welcher nicht mit CAI vertraut ist, möchte ich ich die Möglichkeit haben, Informationen darüber zu erhalten, um verstehen zu können, worum es geht.</td>
     <td></td>
   </tr>
   <tr>
     <td>CIC-US-18</td>
-    <td>Als internationaler Nutzer möchte ich die Möglichkeit haben, die Webapp in verschiedenen Sprachen nutzen zu können, um die Informationen besser zu verstehen.</td>
+    <td>Als internationaler Nutzer:in möchte ich die Möglichkeit haben, die Webapp in verschiedenen Sprachen nutzen zu können, um die Informationen besser zu verstehen.</td>
     <td></td>
   </tr>
   <tr>
     <td>CIC-US-19</td>
-    <td>Als Nutzer möchte ich die Möglichkeit haben, am Anfang ein Tutorial zu nutzen, um mich besser mit der Webapp zurecht zu finden.</td>
+    <td>Als Nutzer:in möchte ich die Möglichkeit haben, am Anfang ein Tutorial zu nutzen, um mich besser mit der Webapp zurecht zu finden.</td>
     <td></td>
   </tr>
   <tr>
     <td>CIC-US-20</td>
-    <td>Als Nutzer möchte ich die Möglichkeit haben, Vorschläge für Alternativen an nicht kompatiblen Stellen zu erhalten, um diese in Betracht ziehen zu können.</td>
+    <td>Als Nutzer:in möchte ich die Möglichkeit haben, Vorschläge für Alternativen an nicht kompatiblen Stellen zu erhalten, um diese in Betracht ziehen zu können.</td>
     <td></td>
   </tr>
   <tr>
     <td>CIC-US-21</td>
-    <td>Als Nutzer möchte ich die Möglichkeit haben, direkt dem Hersteller eines Gerätes oder einer Software eine E-Mail schreiben zu können, um diese auf CAI aufmerksam zu machen und eine Integration zu erbitten.</td>
+    <td>Als Nutzer:in möchte ich die Möglichkeit haben, direkt dem Hersteller eines Gerätes oder einer Software eine E-Mail schreiben zu können, um diese auf CAI aufmerksam zu machen und eine Integration zu erbitten.</td>
     <td></td>
   </tr>
   <tr>
@@ -121,7 +121,7 @@
   </tr>
   <tr>
     <td>CIC-US-24</td>
-    <td>Als interessierter/versierter Nutzer möchte ich die Möglichkeit haben, Einträge zu korrigieren und zu erstellen, um das Tool und dessen Daten aktuell zu halten.</td>
+    <td>Als interessierter/versierter Nutzer:in möchte ich die Möglichkeit haben, Einträge zu korrigieren und zu erstellen, um das Tool und dessen Daten aktuell zu halten.</td>
     <td></td>
   </tr>
   <tr>
@@ -131,7 +131,7 @@
   </tr>
   <tr>
     <td>CIC-US-26</td>
-    <td>Als Nutzer ohne Kenntnisse zu Github/Software möchte ich die Möglichkeit haben, den Entwicklern bei fehlerhaften Daten direkt eine E-Mail zu schreiben, um diese auf den Fehler aufmerksam zu machen.</td>
+    <td>Als Nutzer:in ohne Kenntnisse zu Github/Software möchte ich die Möglichkeit haben, den Entwicklern bei fehlerhaften Daten direkt eine E-Mail zu schreiben, um diese auf den Fehler aufmerksam zu machen.</td>
     <td></td>
   </tr>
   <tr>
