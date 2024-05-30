@@ -145,6 +145,16 @@
     <td></td>
   </tr>
   <tr>
+    <td>CIC-US-29</td>
+    <td>Als Nutzer:in möchte ich die Möglichkeit haben, einen eigenen Bestandteil zu kopieren/duplizieren, um Ihn erneut zu verwenden ohne alle Informationen erneut eingeben zu müssen.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>CIC-US-30</td>
+    <td>Als Nutzer:in möchte ich die Möglichkeit haben, beim hinzufügen von Bestandteilen bereits Kategorien oder Vorschläge angezeigt zu bekommen, um eine Orientierung von Möglichkeiten zu haben.</td>
+    <td></td>
+  </tr>
+  <tr>
     <td>CIC-US-000</td>
     <td></td>
     <td></td>
