@@ -277,6 +277,14 @@ Eine Sammlung von Systemanforderungen, sortiert nach Meilensteinen und Prioritä
       <td></td>
       <td></td>
     </tr>
+    <tr>
+      <td>CIC-SR-44</td>
+      <td>Vorschläge/Kategorien für Bestandteile bei Hinzufügen anzeigen</td>
+      <td>Frontend</td>
+      <td>P3</td>
+      <td>Bestandteil zu Prozess hinzufügen</td>
+      <td></td>
+    </tr>
   </tbody>
 </table>
 
