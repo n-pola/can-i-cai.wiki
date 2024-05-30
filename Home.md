@@ -16,4 +16,6 @@ Dieses Wiki enthält Artefakte, [Decision Records](Decision-records) und Notizen
 # Technologiewahl 
 
 # Datenaggregation
+* [Messenger Test](Messenger-Test)
+
 
