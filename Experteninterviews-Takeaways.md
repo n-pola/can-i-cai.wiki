@@ -23,13 +23,13 @@
   * Instagram (Dedizierte Posts)
 
 # Interview 02 - Wissenschaftlicher Mitarbeiter im Bereich der Öffentlichkeitsarbeit (23.05.24)
+* Hält C2PA auch für sinnvoll und wichtig
 * Viel Content von Smartphones und nicht nur professionelle Kameras
   * 60% dedizierte Kamera, 40% Smartphone
 * Bilder auch von externen Quellen zugesandt
   * Bilder werden teilweise per Messenger (z.B. Signal) verschickt -> Komprimierung
 * Versenden per Mail von Bildern
 * Website mit Wordpress, Wordpress komprimiert Bilder definitiv, weiter technische Details nicht vorhanden
-
 * Nicht jede Software (auch Webapps) kann in diesem Fall einfach so genutzt werden -> DSGVO Konformität -> Datenschutz
 
 * Kamera: Sony Alpha 7 III
