@@ -12,6 +12,10 @@ Dieses Wiki enthält Artefakte, [Decision Records](Decision-records) und Notizen
 * [Usecases](Usecases)
 
 # Gestaltung / Design
+* [Design choices](Design-choices)
+* [Scribbles](Scribbles)
+* [Mockups](Mockups)
+
 
 # Technologiewahl 
 * [Proof of concepts](Proof-of-concepts)
