@@ -1,6 +1,29 @@
 <table>
   <tr>
-    <th>2024-05-31</th>
+    <th>2024-06-01</th>
+    <th>Speichern/Teilen in mobiler Version</th>
+  </tr>
+  <tr>
+    <td>Status:</td>
+    <td>Accepted</td>
+  </tr>
+  <tr>
+    <td>Context:</td>
+    <td>Das die Zusammenfassung des Workflows nicht mehr permanent vollständig angezeigt wird, sondern erst nach einen ausklappen, haben Nutzer:innen keinen dauerhaften Zugriff auf die Share/Save Funktionen</td>
+  </tr>
+  <tr>
+    <td>Decision:</td>
+    <td>Share/Save Funktionen in mobil aus der Zusammenfassung entfernen und als extra funktionen in die Toolbar integrieren.</td>
+  </tr>
+  <tr>
+    <td>Consequences:</td>
+    <td>Share/Save permanent verfügbar</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>2024-06-01</th>
     <th>Löschen von Bestandteilen in der mobilen Version</th>
   </tr>
   <tr>
@@ -23,7 +46,7 @@
 
 <table>
   <tr>
-    <th>2024-05-31</th>
+    <th>2024-06-01</th>
     <th>Custom select dropdwon</th>
   </tr>
   <tr>
