@@ -34,7 +34,7 @@
 
 * Kamera: Sony Alpha 7 III
 * Software
-  * Lumina (früher Lightroom)
+  * Luminar Neo (früher Lightroom)
   * OneDrive
   * Wordpress Website
 
