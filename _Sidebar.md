@@ -13,6 +13,9 @@
 * [Usecases](Usecases)
 
 ## Gestaltung / Design
+* [Design choices](Design-choices)
+* [Scribbles](Scribbles)
+* [Mockups](Mockups)
 
 ## Technologiewahl 
 * [Proof of concepts](Proof-of-concepts)
