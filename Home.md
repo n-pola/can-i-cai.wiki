@@ -14,6 +14,7 @@ Dieses Wiki enthält Artefakte, [Decision Records](Decision-records) und Notizen
 # Gestaltung / Design
 
 # Technologiewahl 
+* [Proof of concepts](Proof-of-concepts)
 
 # Datenaggregation
 * [Messenger Test](Messenger-Test)
