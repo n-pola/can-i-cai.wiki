@@ -15,6 +15,7 @@
 ## Gestaltung / Design
 
 ## Technologiewahl 
+* [Proof of concepts](Proof-of-concepts)
 
 ## Datenaggregation
 * [Messenger Test](Messenger-Test)
