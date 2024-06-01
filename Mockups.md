@@ -1,7 +1,7 @@
 More details and little prototyping can be found in the [Figma Project](https://www.figma.com/design/JpIbUoi0cb19jOONGVUZqZ/Can-I-Cai%3F?node-id=16-1135&t=C44r22jCMh9hEaW8-1)
 
 # Views
-  ## Landingpage
+ ### Landingpage
 <details>
   <summary>Desktop</summary>
 
@@ -17,7 +17,7 @@ More details and little prototyping can be found in the [Figma Project](https://
 </details>
 
 
-## Saved workflow overview
+### Saved workflow overview
 <details>
   <summary>Desktop</summary>
 
@@ -32,7 +32,7 @@ More details and little prototyping can be found in the [Figma Project](https://
 
 </details>
 
-## Workflow editor
+### Workflow editor
 <details>
   <summary>Desktop</summary>
 
@@ -48,15 +48,25 @@ More details and little prototyping can be found in the [Figma Project](https://
 </details>
 
 # Elements
-* [x] Button
-* [x] Workflow list item
-* [x] Tool bar
-* [x] Summary
-* [x] Workflow item
-* [x] Confirmation modal
-* [x] Add component modal
-* [x] Custom component modal
-* [x] Shared modal
-* [x] Toast notification
-* [x] Component detail modal
-* [x] Software/Hardware version confirmation modal
+### Button 
+![Buttons](https://github.com/n-pola/can-i-cai/assets/56259168/f46956bd-cfcf-45af-9f11-45c12ad4158b)
+
+### Workflow list item
+![Workflow listitem](https://github.com/n-pola/can-i-cai/assets/56259168/15e5d08e-9ac1-4b83-9725-6ad848ef691d)
+
+### Tool bar
+![toolbar](https://github.com/n-pola/can-i-cai/assets/56259168/54e1b3fc-d67e-4e96-b496-09d6b960f976)
+
+### Summary
+![Summaries](https://github.com/n-pola/can-i-cai/assets/56259168/2d8766c6-3143-4d33-bc6e-3256b8af820a)
+
+### Workflow item
+![Workflow items v2](https://github.com/n-pola/can-i-cai/assets/56259168/466766fe-3d52-47a6-b52d-80ef7a47136a)
+
+### Confirmation modal, Add component modal, Custom component modal, Shared modal, Component detail modal, Software/Hardware version confirmation modal
+![Modals](https://github.com/n-pola/can-i-cai/assets/56259168/6f515cfe-a90e-4496-85f6-4fc8e5c87c06)
+
+
+### Toast notification
+![Toasts](https://github.com/n-pola/can-i-cai/assets/56259168/ef20cef0-f216-45a8-bed3-c36383d09126)
+
