@@ -1,5 +1,189 @@
 <table>
   <tr>
+    <th>2024-05-31</th>
+    <th>Löschen von Bestandteilen in der mobilen Version</th>
+  </tr>
+  <tr>
+    <td>Status:</td>
+    <td>Accepted</td>
+  </tr>
+  <tr>
+    <td>Context:</td>
+    <td>Die "löschen" Interaktion an Bestandteilen eines Workflows ist in der Desktopversion an ein Hover event geknüpft. Auf Touch-devices gibt es keine Hover events. Bei jeden Bestandteil das "Löschen" icon anzuzeigen überlädt die Ansicht und wirkt redundant.</td>
+  </tr>
+  <tr>
+    <td>Decision:</td>
+    <td>Einen extra "löschen" modus in den Tools hinzufügen, welcher aktiviert werden kann.</td>
+  </tr>
+  <tr>
+    <td>Consequences:</td>
+    <td>Ein löschen auf mobil ist sinnvoll möglich ohne die Darstellung zu beeinflussen.</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>2024-05-31</th>
+    <th>Custom select dropdwon</th>
+  </tr>
+  <tr>
+    <td>Status:</td>
+    <td>Accepted</td>
+  </tr>
+  <tr>
+    <td>Context:</td>
+    <td>In der Webapp wird es einen Select dropdown geben, welcher idealerweise an das Design der ganzen App angepasst werden soll. Allerdings stellen komplett eigens erstellt Dropdowns immer einen gewissen Aufwand dar und können zu Problemen führen.</td>
+  </tr>
+  <tr>
+    <td>Decision:</td>
+    <td>Es wird der native select dropdown genutzt, um die Barrierefreiheit beizubehalten, den nativen support nicht zu verändern und den Nutzer:innen so ein gewohntes Erlebnis zu vermitteln.</td>
+  </tr>
+  <tr>
+    <td>Consequences:</td>
+    <td>Nur der "Dropdown head" muss erstellt und designed werde, das dropdown selber ist nativ</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>2024-05-31</th>
+    <th>Orientierung Workflow Desktop</th>
+  </tr>
+  <tr>
+    <td>Status:</td>
+    <td>Accepted</td>
+  </tr>
+  <tr>
+    <td>Context:</td>
+    <td>In erster Instanz war der Gedanke, den erstellten Workflow von links nach rechts anzuzeigen, entlang der Leserichtung westlicher Nutzer. Allerdings entsteht so im aktuellen Status sehr viel Whitespaces und der Workflow kollidiert schnell mit einem Zusammenfassungselement am rechten Bildrand.</td>
+  </tr>
+  <tr>
+    <td>Decision:</td>
+    <td>In dieser Version wird der Workflow in der Desktop Ansicht auch vertikal dargestellt, um so Kollidierung zu vermeiden und die Fläche besser nutzen zu können. Zudem kann diese Darstellung so direkt für eine mobile Version genutzt werden. Wenn in Version 2.0 parallel Workflows gebaut werden sollen, gilt es diese Entscheidung zu überdenken.</td>
+  </tr>
+  <tr>
+    <td>Consequences:</td>
+    <td>Bessere Darstellung, Workflow universell auch für mobil einsetzbar</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>2024-05-31</th>
+    <th>Parallele / Lineare Workflows</th>
+  </tr>
+  <tr>
+    <td>Status:</td>
+    <td>Accepted</td>
+  </tr>
+  <tr>
+    <td>Context:</td>
+    <td>Es wäre wünschenswert, wenn Nutzer:innen workflows erstellen können, bei denen es zum Beispiel am Anfang mehrere Kameras gibt oder in dem ein Schritt mit zwei unterschiedlichen Sofwares dargestellt werden kann. Allerdings steigt dadurch die Komplexität des Designs, der Daten und der Umsetzung stark an.</td>
+  </tr>
+  <tr>
+    <td>Decision:</td>
+    <td>Feature für eine Version 2.0, in der ersten Version werden nur linear Workflows supported</td>
+  </tr>
+  <tr>
+    <td>Consequences:</td>
+    <td>-</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>2024-05-31</th>
+    <th>Verfügbare Sprachen</th>
+  </tr>
+  <tr>
+    <td>Status:</td>
+    <td>Accepted</td>
+  </tr>
+  <tr>
+    <td>Context:</td>
+    <td>Die Webapp soll grundsätzlich in verschiedenen Sprachen vorhanden sein. Das ist beim Design und der Umsetzung zu beachten. Viele Sprachen zu pflegen ist zeitaufwendig und nicht im Fokus des Projekts.</td>
+  </tr>
+  <tr>
+    <td>Decision:</td>
+    <td>Frontend mit Internationalization vorbereiten, primär erstmal Englisch, wenn überhaupt noch Deutsch dazu</td>
+  </tr>
+  <tr>
+    <td>Consequences:</td>
+    <td>Ready for i18n, aber überschaubarer Aufwand</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>2024-05-30</th>
+    <th>Aggregieren von Smartphonedaten</th>
+  </tr>
+  <tr>
+    <td>Status:</td>
+    <td>Accepted</td>
+  </tr>
+  <tr>
+    <td>Context:</td>
+    <td>Ähnlich wie bei allgemeiner Software und Kameras ist es praktisch nicht möglich einen Überblick über alle Smartphone Modelle zu erhalten. Dennoch sind Smartphones laut Interviews ein großer Bestandteil der Workflows.</td>
+  </tr>
+  <tr>
+    <td>Decision:</td>
+    <td>Smartphones werden nur per Betriebssystem (nur IOS und Android) gepflegt und es werden Apps für die Systeme gelistet, da aktuell kein nativer Support vorhanden ist.</td>
+  </tr>
+  <tr>
+    <td>Consequences:</td>
+    <td>Recherche von Apps, Betriebssysteme in Kategorie "Smartphone" pflegen</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>2024-05-30</th>
+    <th>Aggregation von Daten (Umfang)</th>
+  </tr>
+  <tr>
+    <td>Status:</td>
+    <td>Accepted</td>
+  </tr>
+  <tr>
+    <td>Context:</td>
+    <td>Alle Kameras auf dem Markt und alle möglichen Softwares zu aggregieren und zu pflegen ist praktisch unmöglich, besonders in dem gegebene Zeitrahmen. Zudem ist die Menge an aktuell kompatiblen Bestandteilen deutlich geringen als die Menge an nicht kompatiblen, wodurch es sich lohnt gezielt diese zu berücksichtigen.</td>
+  </tr>
+  <tr>
+    <td>Decision:</td>
+    <td>In der App werden nur aktuell kompatible Bestandteile gepflegt, alle anderen Bestandteile sind implizit als nicht kompatible anzusehen. Zudem werden gängige Bestandteile aus den Interviews gepflegt, um die Datenbasis etwas zu vergrößern. Um trotzdem einen Workflow aufbauen zu können, sollen Nutzer:innen in der Lage sein eigenen Bestandteile im Frontend hinzuzufügen</td>
+  </tr>
+  <tr>
+    <td>Consequences:</td>
+    <td>Nutzer:innen müssen eigenen Bestandteile pflegen können, Datenbasis wird präzise sein und Komponenten der Medienschaffenden aus den Interviews abdecken</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>2024-05-30</th>
+    <th>Nutzung von Logos</th>
+  </tr>
+  <tr>
+    <td>Status:</td>
+    <td>Accepted</td>
+  </tr>
+  <tr>
+    <td>Context:</td>
+    <td>Das Anzeigen von passenden Icons/Logos/Artikelbildern der Softwareprodukte, Hersteller und Plattformen könnte den Nutzer:innen bei schnellen erkennen eines Workflows helfen. Jedoch ist es rechtlich und Copyright technisch ein Wagnis und zudem potentiell mit mehr Pflegeaufwand verknüpft.</td>
+  </tr>
+  <tr>
+    <td>Decision:</td>
+    <td>Verschiedenen Bestandteile werden lediglich mithilfe von Icons aus einem Iconset symbolisiert, um trotzdem einen visuelle Identifikation zu gewährleisten, aber keinen rechtlichen Gefahren ausgesetzt zu sein.</td>
+  </tr>
+  <tr>
+    <td>Consequences:</td>
+    <td>Passendes Iconset suchen</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
     <th>2024-05-26</th>
     <th>Daten aus Repository in DB parsen</th>
   </tr>
@@ -22,35 +206,26 @@
 </table>
 
 
-# Daten aus Repository in DB parsen
-
-
-Date: 2024-05-26
-
-* ## Status
-  * Accepted
-
-* ## Context
-  * Das Projekt soll opensource sein, dazu müssen die Daten für Bestandteile der Workflows im Repository pflegbar sein. Auf diese Daten muss dann im Frontend zugegriffen werden können. Dabei ist die Frage, ob aus den textuellen Daten im Repository ein großer Blob als Output erstellt werden soll (im Zweifel json), welcher dann im Frontend geladen und durchsucht wird oder das Ganze in eine DB geparsed wird.
-
-* ## Decision
-  * Um für eine steigende Anzahl an Daten gerüstet zu sein und im Frontend nicht ein unnötige großes JSON geladen werden muss, bei welchem nur ein Bruchteil der Daten tatsächlich genutzt werden müssten und das Frontend selber diese durchsuchen müsste, werden die textuellen Daten in DB geparsed werden müssen.
-
-* ## Consequences
-  * Es muss recherchiert und entschieden werden, welches Format sich für das Vorhaben eignet und wie aus den textuellen Daten robust eine DB befüllt werden kann.
-
-# Template title
-
-Date: 0000-00-00
-
-* ## Status
-  * (Accepted|In Discussion|Rejected)
-
-* ## Context
-  * tbd
-
-* ## Decision
-  * tbd
-
-* ## Consequences
-  * tbd
+### Template
+<table>
+  <tr>
+    <th>2024-00-00</th>
+    <th>Template</th>
+  </tr>
+  <tr>
+    <td>Status:</td>
+    <td>Accepted|In Discussion|Rejected</td>
+  </tr>
+  <tr>
+    <td>Context:</td>
+    <td>tbd</td>
+  </tr>
+  <tr>
+    <td>Decision:</td>
+    <td>tbd</td>
+  </tr>
+  <tr>
+    <td>Consequences:</td>
+    <td>tbd</td>
+  </tr>
+</table>
