@@ -19,6 +19,7 @@
 
 ## Technologiewahl 
 * [Proof of concepts](Proof-of-concepts)
+* [Data types](Data-types)
 
 ## Datenaggregation
 * [Messenger Test](Messenger-Test)
