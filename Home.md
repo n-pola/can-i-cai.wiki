@@ -19,6 +19,7 @@ Dieses Wiki enthält Artefakte, [Decision Records](Decision-records) und Notizen
 
 # Technologiewahl 
 * [Proof of concepts](Proof-of-concepts)
+* [Data types](Data-types)
 
 # Datenaggregation
 * [Messenger Test](Messenger-Test)
