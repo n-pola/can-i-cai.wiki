@@ -20,6 +20,7 @@
 ## Technologiewahl 
 * [Proof of concepts](Proof-of-concepts)
 * [Data types](Data-types)
+* [Lokales Datenparsing](Lokales-Datenparsing)
 
 ## Datenaggregation
 * [Messenger Test](Messenger-Test)
