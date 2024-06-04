@@ -20,7 +20,8 @@
 ## Development prelude / preparation 
 * [Proof of concepts](Proof-of-concepts)
 * [Data types](Data-types)
-* [Lokales Datenparsing](Lokales-Datenparsing)
+* [Lokales Datenparsing (PoC 1)](Lokales-Datenparsing)
+* [Rest Modell](Rest-Modell)
 
 ## Datenaggregation
 * [Messenger Test](Messenger-Test)
