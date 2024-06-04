@@ -17,7 +17,7 @@
 * [Scribbles](Scribbles)
 * [Mockups](Mockups)
 
-## Technologiewahl 
+## Development prelude / preparation 
 * [Proof of concepts](Proof-of-concepts)
 * [Data types](Data-types)
 * [Lokales Datenparsing](Lokales-Datenparsing)
