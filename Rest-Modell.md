@@ -107,11 +107,15 @@ Rest Modell basierend auf erarbeiteten Anforderungen und Funktionalitäten
 <table>
   <tr>
     <td>Path</td>
-    <th>/categories/{id}</th>
+    <th>/categories/{id}?compatible={compatible}</th>
   </tr>
   <tr>
     <td>Method</td>
     <td>GET</td>
+  </tr>
+  <tr>
+    <td>Query parameters</td>
+    <td>compatible (optional): boolean</td>
   </tr>
   <tr>
     <td>Response</td>
@@ -123,7 +127,7 @@ Rest Modell basierend auf erarbeiteten Anforderungen und Funktionalitäten
   </tr>
   <tr>
     <td>Description</td>
-    <td>Get a category (and its components) by id</td>
+    <td>Get a category (and its components) by id. Get only compatible ones/not compatibles ones with the optional query param</td>
   </tr>
 </table>
 
