@@ -1,5 +1,29 @@
 <table>
   <tr>
+    <th>2024-06-03</th>
+    <th>Eigenes Datenformat/Dataparsing</th>
+  </tr>
+  <tr>
+    <td>Status:</td>
+    <td>Accepted</td>
+  </tr>
+  <tr>
+    <td>Context:</td>
+    <td>Die Daten zu Bestandteilen der Workflows sollen in diesem Projekt im Repository gepflegt werden, um so den Opensource spirit den CAI/C2PA Projekt weiter zu führen. So können andere Contributors Informationen hinzufügen oder aktualisieren. <br> Dabei stellte sich die Frage, ob in Flatfile CMS wie Kirby, Statmic oder Jekyll genutzt werden kann oder ob ein eigenes Fromat/Logik genutzt werden sollte.</td>
+    </td>
+  </tr>
+  <tr>
+    <td>Decision:</td>
+    <td>Flatfile CMS Systeme eignen sich zwar grundsätzlich, um Daten im Repository zu verwalten, für Kirby bräuchte man jedoch eine Lizenz, Jekyll erstellt nur statische Daten (und wir brauchen theoretisch bei steigender Datenmenge dynamisch abfragbare Inhalte) und in jedem Fall müsste sowieso noch ein Backend für die Share Funktionalität aufgebaut werden. Zudem führe alle System noch einen gewissen overhead und Abhängigkeit ein. Deswegen wurde sich dafür entschieden, mit Hilfe des aus Jekyll bekannten Front-matter Formats die Bestandteile als Markdown files im Repo zu pflegen und diese mit einen eigenen NodeJS Parser in die Datenbank zu importieren.</td>
+  </tr>
+  <tr>
+    <td>Consequences:</td>
+    <td>Komplette Kontrolle über Prozess, human readable files, präzise eigene Definitionen möglich</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
     <th>2024-06-01</th>
     <th>Speichern/Teilen in mobiler Version</th>
   </tr>
