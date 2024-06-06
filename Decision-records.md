@@ -1,5 +1,29 @@
 <table>
   <tr>
+    <th>2024-06-06</th>
+    <th>Komponenten eines Workflows als Objekte speichern</th>
+  </tr>
+  <tr>
+    <td>Status:</td>
+    <td>Accepted</td>
+  </tr>
+  <tr>
+    <td>Context:</td>
+    <td>Die Bestandteile eines Workflows (Edges, Nodes, Adjacencies) sollen nach aktuellem Datenmodell im Frontend als JS Maps geführt werden, da diese genau für solche Zwecke gedacht sind. Jedoch lassen sich Maps nicht in JSON parsen (zur Übertragung) oder direkt in der MongoDB speichern. Es ist möglich Maps zu zwei dimensionalen Arrays zu parsen oder in Objekte. In der ersten Iteration waren zwei dimensionale Arrays angedacht, bei denen der erste Wert der Key ist und der zweit Wert die Daten. Jedoch lassen sich solche 2d Arrays sind gut in mongoose schemas definieren/typisieren.</td>
+    </td>
+  </tr>
+  <tr>
+    <td>Decision:</td>
+    <td>Beim Speichern und Übertragen von Workflows werden die properties, welche Maps sind, zu Objekten geparsed.</td>
+  </tr>
+  <tr>
+    <td>Consequences:</td>
+    <td>Eindeutig typisierbar in mongoose schemas, besser lesbar für Entwickler. Anpassung der Types</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
     <th>2024-06-03</th>
     <th>Eigenes Datenformat/Dataparsing</th>
   </tr>
