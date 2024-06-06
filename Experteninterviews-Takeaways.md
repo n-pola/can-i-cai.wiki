@@ -44,3 +44,27 @@
   * Instagram
   * TikTok
   * Eigene Website (Wordpress)
+
+# Interview 03 - Fotograf (05.06.24)
+* Denkt C2PA wird relevant
+* Arbeit natürlich im RAW format
+* Picdrop als Übertragungsplattform
+  * Überträgt Bilder 1:1 ohne Komprimierung
+* In diesem Fall auch auf Socialmedia viele mit Bildern von "normalen" Kameras
+* Aber auch bei gewissen Fällen Smartphone bei freien Mitarbeitern und wird immer mehr
+* AI Tools innerhalb von zb Lightroom als Plugin könnte auch ne Rolle spielen
+* Denkt Tool könnte nützlich sein, da Fotografen bei der steigenden Anzahl an Tool das Gewust nicht überblicken können und Hilfestellung brauchen
+* Auch Plugins ins Software wie Lightroom können eine Rolle spielen
+  * [Imagen-AI](https://imagen-ai.com/)
+
+* Kamera: Canon R6
+
+* Software:
+  * Lightroom Classic
+  * Picdrop
+  * Früher Photoshop, jetzt nicht mehr
+
+* Veröffentlichungsplattformen:
+  * Instagram
+  * LinkedIn viel bei Kunden
+  * Kunden verfügen über Bild und entscheiden, was damit geschieht
