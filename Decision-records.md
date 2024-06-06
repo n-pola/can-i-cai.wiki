@@ -1,6 +1,30 @@
 <table>
   <tr>
     <th>2024-06-06</th>
+    <th>Individuelle Komponenten und bekannte Komponenten in gespeichertem Workflow trennen</th>
+  </tr>
+  <tr>
+    <td>Status:</td>
+    <td>Accepted</td>
+  </tr>
+  <tr>
+    <td>Context:</td>
+    <td>Im initialen Datenmodell war vorgesehen, dass komplett individuelle Bestandteile und bereits vorhandenen (nur deren ID) in der selben "nodes" property gespeichert werden. Das lässt sich aber nur schwer bis gar nicht in einem Mongoose schema definieren, da dies zwei grundverschiedenen Typen sind.</td>
+    </td>
+  </tr>
+  <tr>
+    <td>Decision:</td>
+    <td>Die Bestandteile (Nodes) getrennt voneinander speichern, um die Typen klar definieren und validieren zu können. Die Verbindungen zwischen den Nodes sind in den Edges definiert, also ist das kein Problem.</td>
+  </tr>
+  <tr>
+    <td>Consequences:</td>
+    <td>Types und Schema anpassen, aufwendigerer (de)serialization Prozess im frontend. Besser type safety und daten struktur beim speichern / im backend</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>2024-06-06</th>
     <th>Komponenten eines Workflows als Objekte speichern</th>
   </tr>
   <tr>
