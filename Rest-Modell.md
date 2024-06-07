@@ -33,7 +33,7 @@ Rest Modell basierend auf erarbeiteten Anforderungen und Funktionalitäten
 <table>
   <tr>
     <td>Path</td>
-    <th>/workflow/{id}</th>
+    <th>/workflows/{id}</th>
   </tr>
   <tr>
     <td>Method</td>
@@ -56,7 +56,7 @@ Rest Modell basierend auf erarbeiteten Anforderungen und Funktionalitäten
 <table>
   <tr>
     <td>Path</td>
-    <th>/workflow/{id}</th>
+    <th>/workflows/{id}</th>
   </tr>
   <tr>
     <td>Method</td>
