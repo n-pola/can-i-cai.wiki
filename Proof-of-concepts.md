@@ -41,7 +41,7 @@
   </tr>
 </table>
 
-# External Elements in SVG
+# External Elements in SVG ✅
 <table>
   <tr>
     <th colspan="2">External Elements in SVG</th>
