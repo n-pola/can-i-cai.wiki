@@ -1,5 +1,29 @@
 <table>
   <tr>
+    <th>2024-06-09</th>
+    <th>Persistent IDs in Daten</th>
+  </tr>
+  <tr>
+    <td>Status:</td>
+    <td>Accepted</td>
+  </tr>
+  <tr>
+    <td>Context:</td>
+    <td>In der initialen Version des Parsers werden die Collection der Komponenten, Kategorien und Hersteller komplett geleert und mit neuen Objekten befüllt. Dabei bekommen diese all eine neue ObjectId von der mongodb zugewiesen. Gespeicherte Workflows verweisen jedoch auf diese Ids. Zudem könnte die Webapp nicht nutzbar sein, wenn ein User während einer neuen Datenausspielung die Webapp nutzt, welchen dann noch auf altes Ids verweist.</td>
+    </td>
+  </tr>
+  <tr>
+    <td>Decision:</td>
+    <td>Die IDs werden vom Parser an die Markdown files attached, falls diese noch keine haben, und die gespeicherte ID wird beim nächsten Durchlauf genutzt. Der Validator prüft auch, ob alle files eine _id haben und diese eine valide ObjectId ist.</td>
+  </tr>
+  <tr>
+    <td>Consequences:</td>
+    <td>Komponenten und Kategorien bekommen eindeutige IDs, welche auch zwischen Ausspielungen konsistent bleiben, sodass diese sinnvoll referenziert werden können.</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
     <th>2024-06-06</th>
     <th>Individuelle Komponenten und bekannte Komponenten in gespeichertem Workflow trennen</th>
   </tr>
