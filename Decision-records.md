@@ -1,5 +1,29 @@
 <table>
   <tr>
+    <th>2024-06-15</th>
+    <th>Lokale IDs nicht in URL anzeigen</th>
+  </tr>
+  <tr>
+    <td>Status:</td>
+    <td>Accepted</td>
+  </tr>
+  <tr>
+    <td>Context:</td>
+    <td>Workflows werden im localStorage gespeichert und mit einer uuid versehen. Um diese aufzurufen/zu laden gab es eine Route im Frontend, welche die ID an nimmt und den entsprechenden Workflow lädt/rekonstruiert. Durch das anzeigen in der URL könnte für Nutzer:innen der Eindruck entstehen, dass sie den Link teilen könnten und andere Nutzer:innen diesen dann aufrufen können.</td>
+    </td>
+  </tr>
+  <tr>
+    <td>Decision:</td>
+    <td>Die ID sollte bei lokal gespeicherten Versionen nicht in der URL angezeigt werden, um Missverständnisse zu vermeiden.</td>
+  </tr>
+  <tr>
+    <td>Consequences:</td>
+    <td>Nach dem Laden wird wieder auf `/check` weitergeleitet oder das Laden wird vollständig intern durchgeführt</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
     <th>2024-06-09</th>
     <th>Persistent IDs in Daten</th>
   </tr>
