@@ -1,5 +1,29 @@
 <table>
   <tr>
+    <th>2024-06-18</th>
+    <th>Custom component categories nicht populaten</th>
+  </tr>
+  <tr>
+    <td>Status:</td>
+    <td>Accepted</td>
+  </tr>
+  <tr>
+    <td>Context:</td>
+    <td>Workflows können im localStorage und in der der DB gespeichert werden. Dabei werden jeweils nur die ID zu den Kategorien gespeichert, da diese referenziert werden können und so Daten gespart werden können und immer der aktuellste Stand der Kategorie kommuniziert werden kann. Grundsätzlich kann man diese ID im backend direkt mit der vollen Kategorie "populaten", sodass ein Category object an dessen stelle geliefert wird. Das unterscheidet sich jedoch von dem im local storage gespeicherten Zustand, bei dem nur die ID vorhanden ist. So müsste der reconsturction Prozess zusätzlich angepasst werden.</td>
+    </td>
+  </tr>
+  <tr>
+    <td>Decision:</td>
+    <td>Die category wird nicht im Backend popualted für custom components, sodass der reconstrcution prozess für Workflows aus localstorage und aus DB/backend gleich sind.</td>
+  </tr>
+  <tr>
+    <td>Consequences:</td>
+    <td>Das Frontend muss verfügbare Kategorien laden.</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
     <th>2024-06-15</th>
     <th>Lokale IDs nicht in URL anzeigen</th>
   </tr>
