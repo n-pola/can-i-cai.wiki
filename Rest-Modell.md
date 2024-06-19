@@ -84,7 +84,7 @@ Rest Modell basierend auf erarbeiteten Anforderungen und Funktionalitäten
 <table>
   <tr>
     <td>Path</td>
-    <th>/categories</th>
+    <th>/categories?type={type}</th>
   </tr>
   <tr>
     <td>Method</td>
@@ -100,7 +100,7 @@ Rest Modell basierend auf erarbeiteten Anforderungen und Funktionalitäten
   </tr>
   <tr>
     <td>Description</td>
-    <td>Get all available categories</td>
+    <td>Get all available categories. Use type query to display categories where their components match the requested type.</td>
   </tr>
 </table>
 
