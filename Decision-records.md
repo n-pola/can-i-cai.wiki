@@ -1,6 +1,30 @@
 <table>
   <tr>
     <th>2024-06-20</th>
+    <th>Component types als array</th>
+  </tr>
+  <tr>
+    <td>Status:</td>
+    <td>Accepted</td>
+  </tr>
+  <tr>
+    <td>Context:</td>
+    <td>Ursprünglich waren die types 'input', 'output' und 'input-output' vorgesehen, um alle Komponenten zu klassifizieren. Hier war die Idee, dass zb Photoshop mit input-output auch beschreibt, dass man in Photoshop Bilder erstellen kann. Jedoch hätte ein CLI Tool auch den type input-output, welches aber einen input braucht um einen Output zu generieren. So war es nicht möglich im Frontend die geeigneten Komponenten anzuzeigen.</td>
+    </td>
+  </tr>
+  <tr>
+    <td>Decision:</td>
+    <td>Der Typ einer Komponenten ist ein array aus möglichen Optionen, sodass präziser die Funktion einer Komponente dargestellt werden kann.</td>
+  </tr>
+  <tr>
+    <td>Consequences:</td>
+    <td>Anpassungen in allen Services der Anwendung. Präzisere Daten.</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>2024-06-20</th>
     <th>Category types in parser bestimmen</th>
   </tr>
   <tr>
