@@ -5,7 +5,7 @@ Rest Modell basierend auf erarbeiteten Anforderungen und Funktionalitäten
 <table>
   <tr>
     <td>Path</td>
-    <th>/search?query={query}</th>
+    <th>/search?query={query}?type={type}</th>
   </tr>
   <tr>
     <td>Method</td>
@@ -14,6 +14,7 @@ Rest Modell basierend auf erarbeiteten Anforderungen und Funktionalitäten
   <tr>
     <td>Query parameters</td>
     <td>query : string</td>
+    <td>type : string (repeat same query for multiple values)</td>
   </tr>
   <tr>
     <td>Response</td>
