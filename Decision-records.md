@@ -1,5 +1,29 @@
 <table>
   <tr>
+    <th>2024-06-20</th>
+    <th>Category types in parser bestimmen</th>
+  </tr>
+  <tr>
+    <td>Status:</td>
+    <td>Accepted</td>
+  </tr>
+  <tr>
+    <td>Context:</td>
+    <td>Um im Frontend Kategorien anzeigen zu können, welche für einen bestimmte position im Workflow erlaubt sind/sinnvoll sind muss es Information darüber geben, welche Typen die Komponenten einer Kategorie haben. Der erste Ansatz war es, dies via mongodb aggregation pipelines (ähnlich SQL joins) zu aggregieren, was funktioniert, aber eher umständlich ist. Da beim parsen bereits alle Komponenten einmal verarbeitet werden könnte dies bereits hier geschehen.</td>
+    </td>
+  </tr>
+  <tr>
+    <td>Decision:</td>
+    <td>Eine Kategorie erhält ein Array von Types, welches beim parsen erstellt wird und nicht erst später via aggregations</td>
+  </tr>
+  <tr>
+    <td>Consequences:</td>
+    <td>Die Typen sind statisch in der db abrufbar und auch theoretisch filterbar.</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
     <th>2024-06-18</th>
     <th>Custom component categories nicht populaten</th>
   </tr>
