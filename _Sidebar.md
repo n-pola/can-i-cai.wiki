@@ -21,5 +21,6 @@
 * [Proof of concepts](Proof-of-concepts)
 * [Data types](Data-types)
 * [Lokales Datenparsing (PoC 1)](Lokales-Datenparsing)
+* [External Elements in SVG (PoC 2)](External-Elements-in-SVG)
 * [Rest Modell](Rest-Modell)
 * [Architekturdiagramm](Architekturdiagramm)
