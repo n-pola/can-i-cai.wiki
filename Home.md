@@ -23,3 +23,4 @@ Dieses Wiki enthält Artefakte, [Decision Records](Decision-records) und Notizen
 * [External Elements in SVG (PoC 2)](External-Elements-in-SVG)
 * [Rest Modell](Rest-Modell)
 * [Architekturdiagramm](Architekturdiagramm)
+* [Deployment](Deployment)
