@@ -21,4 +21,4 @@ Dieses Wiki enthält Artefakte, [Decision Records](Decision-records) und Notizen
 * [Data types](Data-types)
 * [Lokales Datenparsing (PoC 1)](Lokales-Datenparsing)
 * [Rest Modell](Rest-Modell)
-
+* [Architekturdiagramm](Architekturdiagramm)
