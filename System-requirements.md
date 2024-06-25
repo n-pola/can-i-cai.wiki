@@ -7,9 +7,9 @@ Eine Sammlung von Systemanforderungen, sortiert nach Meilensteinen und Prioritä
       <th title="Field #1">ID</th>
       <th title="Field #2">Systemanforderung</th>
       <th title="Field #3">Systembereich</th>
-      <th title="Field #5">Priorität</th>
-      <th title="Field #6">Abhängig von</th>
-      <th title="Field #7">Voraussetzung für</th>
+      <th title="Field #4">Priorität</th>
+      <th title="Field #5">Abhängig von</th>
+      <th title="Field #6">Voraussetzung für</th>
     </tr>
   </thead>
   <tbody>
@@ -36,7 +36,8 @@ Eine Sammlung von Systemanforderungen, sortiert nach Meilensteinen und Prioritä
       </td>
       <td>
         Parallele Bestandteile hinzufügen, Bestandteil zwischen zwei bestehenden
-        hinzufügen, Prozess erstellen
+        hinzufügen, Prozess erstellen, Vorschläge/Kategorien für Bestandteile
+        bei hinzufügen anzeigen
       </td>
     </tr>
     <tr>
@@ -178,6 +179,14 @@ Eine Sammlung von Systemanforderungen, sortiert nach Meilensteinen und Prioritä
       <td></td>
     </tr>
     <tr>
+      <td>CIC-SR-28</td>
+      <td>CAI Intro/Informationen erhalten</td>
+      <td>Frontend</td>
+      <td>P3</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
       <td>CIC-SR-29</td>
       <td>Einem Prozess einen Name vergeben</td>
       <td>Frontend</td>
@@ -235,7 +244,7 @@ Eine Sammlung von Systemanforderungen, sortiert nach Meilensteinen und Prioritä
       <td>Frontend</td>
       <td>P2</td>
       <td>Prozess erstellen</td>
-      <td></td>
+      <td>Zoom buttons</td>
     </tr>
     <tr>
       <td>CIC-SR-37</td>
@@ -270,6 +279,14 @@ Eine Sammlung von Systemanforderungen, sortiert nach Meilensteinen und Prioritä
       <td></td>
     </tr>
     <tr>
+      <td>CIC-SR-43</td>
+      <td>Cookie Banner wegen localStorage?</td>
+      <td>Frontend</td>
+      <td>P3</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
       <td>CIC-SR-44</td>
       <td>Toast messages zur Kommunikation mit dem/der Nutzer:in</td>
       <td>Frontend</td>
@@ -278,15 +295,24 @@ Eine Sammlung von Systemanforderungen, sortiert nach Meilensteinen und Prioritä
       <td></td>
     </tr>
     <tr>
-      <td>CIC-SR-44</td>
-      <td>Vorschläge/Kategorien für Bestandteile bei Hinzufügen anzeigen</td>
+      <td>CIC-SR-46</td>
+      <td>Vorschläge/Kategorien für Bestandteile bei hinzufügen anzeigen</td>
       <td>Frontend</td>
       <td>P3</td>
       <td>Bestandteil zu Prozess hinzufügen</td>
       <td></td>
     </tr>
+    <tr>
+      <td>CIC-SR-47</td>
+      <td>Transformation der Editorfläche resetten</td>
+      <td>Frontend</td>
+      <td>P3</td>
+      <td></td>
+      <td></td>
+    </tr>
   </tbody>
 </table>
+
 
 ## Version 2.0
 
@@ -296,9 +322,9 @@ Eine Sammlung von Systemanforderungen, sortiert nach Meilensteinen und Prioritä
       <th title="Field #1">ID</th>
       <th title="Field #2">Systemanforderung</th>
       <th title="Field #3">Systembereich</th>
-      <th title="Field #5">Priorität</th>
-      <th title="Field #6">Abhängig von</th>
-      <th title="Field #7">Voraussetzung für</th>
+      <th title="Field #4">Priorität</th>
+      <th title="Field #5">Abhängig von</th>
+      <th title="Field #6">Voraussetzung für</th>
     </tr>
   </thead>
   <tbody>
@@ -380,6 +406,54 @@ Eine Sammlung von Systemanforderungen, sortiert nach Meilensteinen und Prioritä
       <td>Backend, Daten</td>
       <td></td>
       <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>CIC-SR-48</td>
+      <td>Mobile Version</td>
+      <td>Frontend</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>CIC-SR-49</td>
+      <td>Vertikaler Workflow je nach Auflösung</td>
+      <td>Frontend</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>CIC-SR-50</td>
+      <td>Mobile Summary</td>
+      <td>Frontend</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>CIC-SR-51</td>
+      <td>High Contrast mode</td>
+      <td>Frontend</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>CIC-SR-52</td>
+      <td>Bestandteile können Plugins haben</td>
+      <td>Backend, Daten, Frontend</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>CIC-SR-53</td>
+      <td>Zoom buttons</td>
+      <td>Frontend</td>
+      <td>P3</td>
+      <td>Prozess Editor Fläche Zoomen</td>
       <td></td>
     </tr>
   </tbody>
