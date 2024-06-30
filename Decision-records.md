@@ -1,5 +1,29 @@
 <table>
   <tr>
+    <th>2024-06-30</th>
+    <th>Keine Select/Move tools auf mobile</th>
+  </tr>
+  <tr>
+    <td>Status:</td>
+    <td>Accepted</td>
+  </tr>
+  <tr>
+    <td>Context:</td>
+    <td>Durch die Touch eingabe ist ein selektieren zwischen move und select tool nicht nötig. Zudem gibt es im mobile design zusätzlich tools, wodurch mehr platz gebraucht wird.</td>
+    </td>
+  </tr>
+  <tr>
+    <td>Decision:</td>
+    <td>Mobile keine select/move tools</td>
+  </tr>
+  <tr>
+    <td>Consequences:</td>
+    <td>Es ändert sich nichts für Nutzer:innen, aber es gibt mehr Platz für weitere tools</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
     <th>2024-06-20</th>
     <th>Component types als array</th>
   </tr>
