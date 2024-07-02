@@ -13,8 +13,8 @@ Rest Modell basierend auf erarbeiteten Anforderungen und Funktionalitäten
   </tr>
   <tr>
     <td>Query parameters</td>
-    <td>query : string</td>
-    <td>type : string (repeat same query for multiple values)</td>
+    <td>query : string<br>
+    type : string (repeat same query for multiple values)</td>
   </tr>
   <tr>
     <td>Response</td>
