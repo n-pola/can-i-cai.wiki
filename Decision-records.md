@@ -24,6 +24,30 @@
 
 <table>
   <tr>
+    <th>2024-06-30</th>
+    <th>Mobile Version umsetzen</th>
+  </tr>
+  <tr>
+    <td>Status:</td>
+    <td>Accepted</td>
+  </tr>
+  <tr>
+    <td>Context:</td>
+    <td>Eine mobile Version war in der initialen Planung der Systemanforderungen aus zeitlichen Gründen erst für die Version 2 nach der Arbeit vorgesehen.</td>
+    </td>
+  </tr>
+  <tr>
+    <td>Decision:</td>
+    <td>Da mobiler Traffic eine zu große Rolle in der Nutzung des Internets spielt, wurde entschieden diese dennoch (soweit wie möglich) umzusetzen. Hierbei sind besonders die Touchinteraktionen zu beachten.</td>
+  </tr>
+  <tr>
+    <td>Consequences:</td>
+    <td>Die Webapp ist auch auf mobilen Geräten nutzbar.</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
     <th>2024-06-20</th>
     <th>Component types als array</th>
   </tr>
