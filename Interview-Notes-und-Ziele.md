@@ -24,12 +24,11 @@
 - Denkst du die Authentizität von Medien im Web ist aktuell gegeben?
 - Denkst du CAI/C2PA könnte in deinem Anwendungsbereich zukünftig relevant und nützlich sein?
     - Wenn ja, denkst du das es ein bestreben zur Umsetzung geben wird?
-- Kannst du mir bitte einmal Euren Prozess zur Veröffentlichung eines Bildes erklären? Von der Aufnahmen, über alle Softwareschritte hinweg zum veröffentlichten Bild.
+- Kannst du mir bitte einmal euren Prozess zur Veröffentlichung eines Bildes erklären? Von der Aufnahmen über alle Softwareschritte hinweg zum veröffentlichten Bild.
     - Mit welchen Geräten werden Bilder erstellt?
     - Welche Version von Software X wird genutzt?
     - Haben mehrere Parteien einen Anteil an dem Prozess?
     - Gibt es unterschiedliche Prozesse, je nach Veröffentlichungsziel, Anwendung, Kamera o.ä.?
-- Auf welchen Plattformen veröffentlichst du/ihr euren Bilder in der Regel?
+- Auf welchen Plattformen veröffentlichst du/ihr eure Bilder in der Regel?
     - Wenn eigene Plattform ⇒ Weißt du, wie und ob bei eurer eigenen Plattform Bilder komprimiert oder resized werden?
-- Fändest du ein Tool hilfreich, welches es dir ermöglicht deinen Prozess/den Prozess deines Unternehmens auf die Kompatibilität mit CAI zu überprüfen, um besser einschätzen zu können, ob eine Adaption möglich wäre?
-    - Sollten in diesem Tool auch Erklärungen zu CAI zu finden sein?
+- Fändest du ein Tool hilfreich, welches es dir ermöglicht, deinen Prozess/den Prozess deines Unternehmens auf die Kompatibilität mit CAI zu überprüfen, um besser einschätzen zu können, ob eine Adaption möglich wäre?
