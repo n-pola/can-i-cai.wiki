@@ -1,5 +1,29 @@
 <table>
   <tr>
+    <th>2024-07-10</th>
+    <th>Komponenten Daten sollten Quelle beinhalten</th>
+  </tr>
+  <tr>
+    <td>Status:</td>
+    <td>Accepted</td>
+  </tr>
+  <tr>
+    <td>Context:</td>
+    <td>In diesem Projekt werden Informationen zur Kompatibilität von Komponenten mit den CAI/C2PA Standards aus verschiedenen Quellen zusammengetragen. Wenn eine Behauptung aufgestellt wird, ein Produkt sein kompatibel, sollte diese mit einer Referenz zu einer Quelle hinterlegt sein.</td>
+    </td>
+  </tr>
+  <tr>
+    <td>Decision:</td>
+    <td>Wenn eine Komponente kompatibel ist, muss sie eine Quelle enthalten oder die Information, dass die Behauptung der Kompatibilität geprüft wurde.</td>
+  </tr>
+  <tr>
+    <td>Consequences:</td>
+    <td>Anpassungen der Daten, Vaildators, Types und Schemas und anzeigen der Quelle/Überprüfung im Frontend</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
     <th>2024-06-30</th>
     <th>Keine Select/Move tools auf mobile</th>
   </tr>
