@@ -22,6 +22,25 @@ Die unterschiedlichen Schriftgrößen für Überschriften und Fließtexte wurden
 
 <img width="1001" alt="Font" src="https://github.com/n-pola/can-i-cai/assets/56259168/b996bf93-7846-4cba-90d7-fef493527b3d">
 
+# Grids
+### Desktop
+* Grid-count: 10
+* Grid-margin: 40px
+* Grid-gutter: 20px
+
+![cic-grid-desktop](https://github.com/n-pola/can-i-cai/assets/56259168/d1831c60-8c78-42dc-b8ae-1b2b23bbcd4e)
+
+### Mobile
+* Grid-count: 5
+* Grid-margin: 20px
+* Grid-gutter: 10px
+
+![cic-grid-mobile](https://github.com/n-pola/can-i-cai/assets/56259168/db0f8060-35f1-4fe1-9cb1-703d448a58ba)
+
+
+
+
+
 # Logo
 Um der Applikation einen Wiedererkennungswert und eine Identität zu verleihen wurde ein Logo gestaltet. 
 Diese basiert auf dem Acronym "CIC" des Anwedungsnamens "Can I CAI?" und stellt eine Kamera dar, der zentrale Ausgangspunkt zur Erstellung von authentischen Medien.
