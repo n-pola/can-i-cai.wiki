@@ -1,5 +1,29 @@
 <table>
   <tr>
+    <th>2024-07-11</th>
+    <th>Type Erklärung</th>
+  </tr>
+  <tr>
+    <td>Status:</td>
+    <td>Accepted</td>
+  </tr>
+  <tr>
+    <td>Context:</td>
+    <td>In dieser Version der Applikation kann noch keine "Tutorial" implementiert werden. Dennoch sollte es Nutzer möglich sein zu verstehen, was mit den Typen eines Bestandteils gemeint ist.</td>
+    </td>
+  </tr>
+  <tr>
+    <td>Decision:</td>
+    <td>Type Erklärung via Modal in custom component dialog und add component dialog einbinden.</td>
+  </tr>
+  <tr>
+    <td>Consequences:</td>
+    <td>Erstellung des Erklärungsmodal, Anpassung der bestehenden Modals</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
     <th>2024-07-10</th>
     <th>Komponenten Daten sollten Quelle beinhalten</th>
   </tr>
