@@ -25,3 +25,4 @@
 * [Rest Modell](Rest-Modell)
 * [Architekturdiagramm](Architekturdiagramm)
 * [Deployment](Deployment)
+* [Useful snippets](Useful-Snippets)
