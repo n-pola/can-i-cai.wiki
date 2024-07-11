@@ -24,3 +24,4 @@ Dieses Wiki enthält Artefakte, [Decision Records](Decision-records) und Notizen
 * [Rest Modell](Rest-Modell)
 * [Architekturdiagramm](Architekturdiagramm)
 * [Deployment](Deployment)
+* [Useful snippets](Useful-Snippets)
