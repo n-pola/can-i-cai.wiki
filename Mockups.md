@@ -36,14 +36,14 @@ More details and little prototyping can be found in the [Figma Project](https://
 <details>
   <summary>Desktop</summary>
 
-![Editor - workflow failed](https://github.com/n-pola/can-i-cai/assets/56259168/de4108e1-8ad6-4366-b9fe-f330878959a4)
+![Editor - workflow failed](https://github.com/n-pola/can-i-cai/assets/56259168/10460c0c-a625-4ad7-928a-75b09b28b6ff)
 
 </details>
 
 <details>
   <summary>Mobile</summary>
 
-![Editor - summary expanded](https://github.com/n-pola/can-i-cai/assets/56259168/69490345-1a56-422f-8cab-d9758fd4b162)
+![Editor - summary expanded](https://github.com/n-pola/can-i-cai/assets/56259168/f888de67-1426-4f2a-8fdd-219ccf89d200)
 
 </details>
 
@@ -55,16 +55,18 @@ More details and little prototyping can be found in the [Figma Project](https://
 ![Workflow listitem](https://github.com/n-pola/can-i-cai/assets/56259168/15e5d08e-9ac1-4b83-9725-6ad848ef691d)
 
 ### Tool bar
-![toolbar](https://github.com/n-pola/can-i-cai/assets/56259168/54e1b3fc-d67e-4e96-b496-09d6b960f976)
+![Tools](https://github.com/n-pola/can-i-cai/assets/56259168/5eb0d1f2-3f7a-4552-9196-d4d80ebd04f3)
+
 
 ### Summary
 ![Summaries](https://github.com/n-pola/can-i-cai/assets/56259168/2d8766c6-3143-4d33-bc6e-3256b8af820a)
 
 ### Workflow item
-![Workflow items v2](https://github.com/n-pola/can-i-cai/assets/56259168/466766fe-3d52-47a6-b52d-80ef7a47136a)
+![Workflow items v2](https://github.com/n-pola/can-i-cai/assets/56259168/28ccae37-dc2d-43e1-ab7d-03427f72f3da)
+
 
 ### Confirmation modal, Add component modal, Custom component modal, Shared modal, Component detail modal, Software/Hardware version confirmation modal
-![Modals](https://github.com/n-pola/can-i-cai/assets/56259168/6f515cfe-a90e-4496-85f6-4fc8e5c87c06)
+![Modals](https://github.com/n-pola/can-i-cai/assets/56259168/9e87815a-310b-42b1-a788-ee46517ad528)
 
 
 ### Toast notification
