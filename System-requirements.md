@@ -456,6 +456,22 @@ Eine Sammlung von Systemanforderungen, sortiert nach Meilensteinen und Prioritä
       <td>Prozess Editor Fläche Zoomen</td>
       <td></td>
     </tr>
+    <tr>
+      <td>CIC-SR-56</td>
+      <td>Additional Info in allen Sprachen</td>
+      <td>Daten, Backend, Frontend</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>CIC-SR-57</td>
+      <td>Aktionen Rückgängig machen/wiederholen (strg + z)</td>
+      <td>Frontend</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
   </tbody>
 </table>
 
